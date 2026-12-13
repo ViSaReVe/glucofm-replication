@@ -1,0 +1,183 @@
+{
+  "table3_summary": {
+    "win_control6": 52.89,
+    "win_stats8_circ": 54.96,
+    "win_raw128_3seed": 55.55,
+    "win_h32_3seed": 56.18,
+    "subj_h32_3seed": 65.9,
+    "glucofm_table3": 55.41,
+    "cells_beating_or_tying_glucofm": 5
+  },
+  "table3_cells": [
+    {
+      "cohort": "cgmacros",
+      "task": "diabetes3",
+      "glucofm": 65.9,
+      "cgm_jepa": 63.0,
+      "win_control6": 61.7,
+      "win_stats8_circ": 62.9,
+      "win_raw128_3seed_mean": 62.5,
+      "win_h32_3seed_mean": 62.7,
+      "win_h32_3seed_sd": 0.12,
+      "subj_h32_3seed_mean": 71.3
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "glucofm": 91.9,
+      "cgm_jepa": 86.2,
+      "win_control6": 88.3,
+      "win_stats8_circ": 90.6,
+      "win_raw128_3seed_mean": 86.4,
+      "win_h32_3seed_mean": 90.7,
+      "win_h32_3seed_sd": 0.02,
+      "subj_h32_3seed_mean": 96.9
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "hyperlipidemia",
+      "glucofm": 36.1,
+      "cgm_jepa": 28.7,
+      "win_control6": 35.6,
+      "win_stats8_circ": 40.9,
+      "win_raw128_3seed_mean": 38.9,
+      "win_h32_3seed_mean": 41.0,
+      "win_h32_3seed_sd": 0.21,
+      "subj_h32_3seed_mean": 58.9
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "obesity",
+      "glucofm": 64.9,
+      "cgm_jepa": 55.5,
+      "win_control6": 60.7,
+      "win_stats8_circ": 71.2,
+      "win_raw128_3seed_mean": 64.9,
+      "win_h32_3seed_mean": 71.2,
+      "win_h32_3seed_sd": 0.2,
+      "subj_h32_3seed_mean": 82.3
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "glucofm": 67.0,
+      "cgm_jepa": 69.1,
+      "win_control6": 58.5,
+      "win_stats8_circ": 54.3,
+      "win_raw128_3seed_mean": 65.3,
+      "win_h32_3seed_mean": 63.6,
+      "win_h32_3seed_sd": 4.22,
+      "subj_h32_3seed_mean": 71.9
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hyperlipidemia",
+      "glucofm": 33.5,
+      "cgm_jepa": 37.4,
+      "win_control6": 36.3,
+      "win_stats8_circ": 35.6,
+      "win_raw128_3seed_mean": 42.7,
+      "win_h32_3seed_mean": 39.1,
+      "win_h32_3seed_sd": 2.96,
+      "subj_h32_3seed_mean": 47.7
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hypoglycemia",
+      "glucofm": 21.1,
+      "cgm_jepa": 17.8,
+      "win_control6": 11.3,
+      "win_stats8_circ": 14.8,
+      "win_raw128_3seed_mean": 16.8,
+      "win_h32_3seed_mean": 15.3,
+      "win_h32_3seed_sd": 2.86,
+      "subj_h32_3seed_mean": 29.4
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "glucofm": 66.2,
+      "cgm_jepa": 59.9,
+      "win_control6": 64.6,
+      "win_stats8_circ": 68.7,
+      "win_raw128_3seed_mean": 60.5,
+      "win_h32_3seed_mean": 68.8,
+      "win_h32_3seed_sd": 0.06,
+      "subj_h32_3seed_mean": 71.9
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "glucofm": 60.2,
+      "cgm_jepa": 56.8,
+      "win_control6": 60.7,
+      "win_stats8_circ": 63.6,
+      "win_raw128_3seed_mean": 59.7,
+      "win_h32_3seed_mean": 64.0,
+      "win_h32_3seed_sd": 0.28,
+      "subj_h32_3seed_mean": 72.0
+    },
+    {
+      "cohort": "hall",
+      "task": "hyperlipidemia",
+      "glucofm": 14.4,
+      "cgm_jepa": 17.3,
+      "win_control6": 15.0,
+      "win_stats8_circ": 14.1,
+      "win_raw128_3seed_mean": 25.1,
+      "win_h32_3seed_mean": 13.7,
+      "win_h32_3seed_sd": 0.06,
+      "subj_h32_3seed_mean": 26.8
+    },
+    {
+      "cohort": "hall",
+      "task": "glucotype_severe",
+      "glucofm": 88.3,
+      "cgm_jepa": 87.6,
+      "win_control6": 89.1,
+      "win_stats8_circ": 87.9,
+      "win_raw128_3seed_mean": 88.2,
+      "win_h32_3seed_mean": 87.9,
+      "win_h32_3seed_sd": 0.03,
+      "subj_h32_3seed_mean": 95.8
+    }
+  ],
+  "table5_transfer": {
+    "CGMacros->Hall": {
+      "diabetes": {
+        "h32_3seed_pr": 70.4,
+        "h32_3seed_roc": 78.2,
+        "glucofm_ref": {
+          "pr": 63.3,
+          "roc": 78.2
+        }
+      },
+      "insulin_resistance": {
+        "h32_3seed_pr": 62.7,
+        "h32_3seed_roc": 72.9,
+        "glucofm_ref": {
+          "pr": 61.7,
+          "roc": 72.5
+        }
+      }
+    },
+    "Hall->CGMacros": {
+      "diabetes": {
+        "h32_3seed_pr": 90.5,
+        "h32_3seed_roc": 82.7,
+        "glucofm_ref": {
+          "pr": 88.8,
+          "roc": 81.3
+        }
+      },
+      "insulin_resistance": {
+        "h32_3seed_pr": 91.4,
+        "h32_3seed_roc": 82.4,
+        "glucofm_ref": {
+          "pr": 90.0,
+          "roc": 78.8
+        }
+      }
+    }
+  }
+}

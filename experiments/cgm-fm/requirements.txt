@@ -1,0 +1,10 @@
+# Third-party packages imported under src/ and scripts/.
+# torch==2.5.1 is the version named in README.md.
+# numpy, pandas, and scikit-learn are the newest PyPI releases on or before
+# the torch 2.5.1 release date (2024-10-29).
+numpy==2.1.2
+# Runtime dependency of pandas.read_excel, not a direct import.
+openpyxl==3.1.5
+pandas==2.2.3
+scikit-learn==1.5.2
+torch==2.5.1

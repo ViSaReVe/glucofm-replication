@@ -1,0 +1,13 @@
+data/
+models/checkpoints/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+.DS_Store
+
+# Small pretrain-only PCA projections used by the v3 readout (override the root *.npz rule)
+!models/pca/*.npz

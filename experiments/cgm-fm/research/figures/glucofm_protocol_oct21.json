@@ -1,0 +1,400 @@
+{
+  "summary": {
+    "n_cells": 11,
+    "window_level_mean": {
+      "control6": 52.89,
+      "stats8": 53.75,
+      "raw128": 55.72,
+      "v3": 54.14
+    },
+    "subject_level_mean": {
+      "control6": 60.91,
+      "stats8": 63.11,
+      "raw128": 66.76,
+      "v3": 63.66
+    },
+    "glucofm_table3_mean_same_cells": {
+      "GlucoFM": 55.41,
+      "CGM-JEPA": 52.66,
+      "CGMformer": 50.65,
+      "MantisV2": 53.71
+    }
+  },
+  "cells": [
+    {
+      "cohort": "cgmacros",
+      "task": "diabetes3",
+      "n_classes": 3,
+      "n_subjects": 45,
+      "n_windows": 867,
+      "subject_class_counts": [
+        15,
+        16,
+        14
+      ],
+      "window_prevalence": null,
+      "glucofm_table3_pr": {
+        "GlucoFM": 65.9,
+        "CGM-JEPA": 63.0,
+        "CGMformer": 63.3,
+        "MantisV2": 63.6
+      },
+      "window_level": {
+        "control6": 61.7,
+        "control6_fold_sd": 8.8,
+        "stats8": 61.7,
+        "stats8_fold_sd": 10.1,
+        "raw128": 62.5,
+        "raw128_fold_sd": 8.0,
+        "v3": 62.0,
+        "v3_fold_sd": 9.8
+      },
+      "subject_level": {
+        "control6": 76.2,
+        "stats8": 71.7,
+        "raw128": 75.4,
+        "v3": 71.5
+      }
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "n_classes": 2,
+      "n_subjects": 45,
+      "n_windows": 867,
+      "subject_class_counts": [
+        13,
+        32
+      ],
+      "window_prevalence": 0.707035755478662,
+      "glucofm_table3_pr": {
+        "GlucoFM": 91.9,
+        "CGM-JEPA": 86.2,
+        "CGMformer": 89.9,
+        "MantisV2": 91.2
+      },
+      "window_level": {
+        "control6": 88.3,
+        "control6_fold_sd": 9.6,
+        "stats8": 89.7,
+        "stats8_fold_sd": 8.6,
+        "raw128": 86.4,
+        "raw128_fold_sd": 9.8,
+        "v3": 89.5,
+        "v3_fold_sd": 8.6
+      },
+      "subject_level": {
+        "control6": 93.3,
+        "stats8": 94.2,
+        "raw128": 94.5,
+        "v3": 94.1
+      }
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "hyperlipidemia",
+      "n_classes": 2,
+      "n_subjects": 45,
+      "n_windows": 867,
+      "subject_class_counts": [
+        33,
+        12
+      ],
+      "window_prevalence": 0.26412918108419836,
+      "glucofm_table3_pr": {
+        "GlucoFM": 36.1,
+        "CGM-JEPA": 28.7,
+        "CGMformer": 31.8,
+        "MantisV2": 30.3
+      },
+      "window_level": {
+        "control6": 35.6,
+        "control6_fold_sd": 13.2,
+        "stats8": 30.2,
+        "stats8_fold_sd": 9.3,
+        "raw128": 38.9,
+        "raw128_fold_sd": 15.4,
+        "v3": 34.2,
+        "v3_fold_sd": 11.1
+      },
+      "subject_level": {
+        "control6": 41.7,
+        "stats8": 44.2,
+        "raw128": 52.6,
+        "v3": 42.8
+      }
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "obesity",
+      "n_classes": 2,
+      "n_subjects": 45,
+      "n_windows": 867,
+      "subject_class_counts": [
+        22,
+        23
+      ],
+      "window_prevalence": 0.5121107266435986,
+      "glucofm_table3_pr": {
+        "GlucoFM": 64.9,
+        "CGM-JEPA": 55.5,
+        "CGMformer": 68.1,
+        "MantisV2": 62.8
+      },
+      "window_level": {
+        "control6": 60.7,
+        "control6_fold_sd": 11.0,
+        "stats8": 64.7,
+        "stats8_fold_sd": 10.9,
+        "raw128": 64.9,
+        "raw128_fold_sd": 10.5,
+        "v3": 64.9,
+        "v3_fold_sd": 11.2
+      },
+      "subject_level": {
+        "control6": 71.6,
+        "stats8": 71.3,
+        "raw128": 78.9,
+        "v3": 76.0
+      }
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "n_classes": 2,
+      "n_subjects": 65,
+      "n_windows": 609,
+      "subject_class_counts": [
+        24,
+        41
+      ],
+      "window_prevalence": 0.5845648604269293,
+      "glucofm_table3_pr": {
+        "GlucoFM": 67.0,
+        "CGM-JEPA": 69.1,
+        "CGMformer": 54.8,
+        "MantisV2": 64.1
+      },
+      "window_level": {
+        "control6": 58.5,
+        "control6_fold_sd": 8.6,
+        "stats8": 55.2,
+        "stats8_fold_sd": 6.5,
+        "raw128": 62.2,
+        "raw128_fold_sd": 9.8,
+        "v3": 54.3,
+        "v3_fold_sd": 6.4
+      },
+      "subject_level": {
+        "control6": 63.8,
+        "stats8": 70.1,
+        "raw128": 67.8,
+        "v3": 67.6
+      }
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hyperlipidemia",
+      "n_classes": 2,
+      "n_subjects": 65,
+      "n_windows": 609,
+      "subject_class_counts": [
+        45,
+        20
+      ],
+      "window_prevalence": 0.30870279146141216,
+      "glucofm_table3_pr": {
+        "GlucoFM": 33.5,
+        "CGM-JEPA": 37.4,
+        "CGMformer": 40.6,
+        "MantisV2": 33.3
+      },
+      "window_level": {
+        "control6": 36.3,
+        "control6_fold_sd": 9.2,
+        "stats8": 35.7,
+        "stats8_fold_sd": 8.0,
+        "raw128": 42.3,
+        "raw128_fold_sd": 10.7,
+        "v3": 37.5,
+        "v3_fold_sd": 8.4
+      },
+      "subject_level": {
+        "control6": 43.3,
+        "stats8": 38.6,
+        "raw128": 46.8,
+        "v3": 40.4
+      }
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hypoglycemia",
+      "n_classes": 2,
+      "n_subjects": 65,
+      "n_windows": 609,
+      "subject_class_counts": [
+        56,
+        9
+      ],
+      "window_prevalence": 0.12151067323481117,
+      "glucofm_table3_pr": {
+        "GlucoFM": 21.1,
+        "CGM-JEPA": 17.8,
+        "CGMformer": 11.9,
+        "MantisV2": 22.0
+      },
+      "window_level": {
+        "control6": 11.3,
+        "control6_fold_sd": 3.0,
+        "stats8": 16.0,
+        "stats8_fold_sd": 5.7,
+        "raw128": 22.2,
+        "raw128_fold_sd": 16.6,
+        "v3": 14.5,
+        "v3_fold_sd": 5.1
+      },
+      "subject_level": {
+        "control6": 29.6,
+        "stats8": 33.2,
+        "raw128": 47.2,
+        "v3": 31.9
+      }
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "n_classes": 2,
+      "n_subjects": 56,
+      "n_windows": 250,
+      "subject_class_counts": [
+        37,
+        19
+      ],
+      "window_prevalence": 0.356,
+      "glucofm_table3_pr": {
+        "GlucoFM": 66.2,
+        "CGM-JEPA": 59.9,
+        "CGMformer": 51.1,
+        "MantisV2": 57.7
+      },
+      "window_level": {
+        "control6": 64.6,
+        "control6_fold_sd": 13.0,
+        "stats8": 70.4,
+        "stats8_fold_sd": 13.6,
+        "raw128": 60.5,
+        "raw128_fold_sd": 11.3,
+        "v3": 69.4,
+        "v3_fold_sd": 13.4
+      },
+      "subject_level": {
+        "control6": 65.7,
+        "stats8": 73.0,
+        "raw128": 63.4,
+        "v3": 70.3
+      }
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "n_classes": 2,
+      "n_subjects": 56,
+      "n_windows": 250,
+      "subject_class_counts": [
+        35,
+        21
+      ],
+      "window_prevalence": 0.352,
+      "glucofm_table3_pr": {
+        "GlucoFM": 60.2,
+        "CGM-JEPA": 56.8,
+        "CGMformer": 48.0,
+        "MantisV2": 59.3
+      },
+      "window_level": {
+        "control6": 60.7,
+        "control6_fold_sd": 12.6,
+        "stats8": 65.3,
+        "stats8_fold_sd": 13.0,
+        "raw128": 59.7,
+        "raw128_fold_sd": 9.9,
+        "v3": 65.1,
+        "v3_fold_sd": 12.9
+      },
+      "subject_level": {
+        "control6": 67.7,
+        "stats8": 72.4,
+        "raw128": 76.4,
+        "v3": 75.3
+      }
+    },
+    {
+      "cohort": "hall",
+      "task": "hyperlipidemia",
+      "n_classes": 2,
+      "n_subjects": 56,
+      "n_windows": 250,
+      "subject_class_counts": [
+        48,
+        8
+      ],
+      "window_prevalence": 0.156,
+      "glucofm_table3_pr": {
+        "GlucoFM": 14.4,
+        "CGM-JEPA": 17.3,
+        "CGMformer": 18.0,
+        "MantisV2": 25.0
+      },
+      "window_level": {
+        "control6": 15.0,
+        "control6_fold_sd": 8.3,
+        "stats8": 14.3,
+        "stats8_fold_sd": 6.6,
+        "raw128": 25.1,
+        "raw128_fold_sd": 14.3,
+        "v3": 15.7,
+        "v3_fold_sd": 7.3
+      },
+      "subject_level": {
+        "control6": 19.8,
+        "stats8": 28.7,
+        "raw128": 32.4,
+        "v3": 32.7
+      }
+    },
+    {
+      "cohort": "hall",
+      "task": "glucotype_severe",
+      "n_classes": 2,
+      "n_subjects": 56,
+      "n_windows": 250,
+      "subject_class_counts": [
+        34,
+        22
+      ],
+      "window_prevalence": 0.396,
+      "glucofm_table3_pr": {
+        "GlucoFM": 88.3,
+        "CGM-JEPA": 87.6,
+        "CGMformer": 79.6,
+        "MantisV2": 81.5
+      },
+      "window_level": {
+        "control6": 89.1,
+        "control6_fold_sd": 6.5,
+        "stats8": 88.1,
+        "stats8_fold_sd": 6.9,
+        "raw128": 88.2,
+        "raw128_fold_sd": 5.6,
+        "v3": 88.4,
+        "v3_fold_sd": 6.5
+      },
+      "subject_level": {
+        "control6": 97.3,
+        "stats8": 96.8,
+        "raw128": 99.0,
+        "v3": 97.7
+      }
+    }
+  ]
+}

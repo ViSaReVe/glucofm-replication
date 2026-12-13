@@ -154,6 +154,10 @@ It does **not** reproduce the recorded 2026-09-07 numbers, by design: it partiti
 
 Some layer details are not fully specified in v1. The repository records its choices and actual parameter count instead of claiming exact source equivalence. A synthetic result, even a high score, cannot establish clinical validity or reproduce the paper's benchmark. The central real-data milestone is a subject-separated experiment on an accessible cohort, with the same baselines and a documented data-access protocol.
 
+## Extended experiments: CGM-FM
+
+[`experiments/cgm-fm/`](experiments/cgm-fm/) holds a separate, self-contained research track (Oct 2026) that builds on the same dual-stream JEPA recipe: a 12-task subject-level phenotype suite, ablations of masking, pooling and readouts, a locked held-out benchmark for short-horizon forecasting and insulin-resistance identification, and head-to-head runs against open-weight MantisV2 and Chronos-2. It has its own package (`cgmfm`), scripts, scoreboard and research notes, and is not part of the tested `glucofm` package above. Start with its [README](experiments/cgm-fm/README.md) and [scoreboard](experiments/cgm-fm/research/scoreboard.md).
+
 ## Citation and license
 
 Credit the research paper when using or discussing its method; [CITATION.bib](CITATION.bib) contains its reference. Implementation code is under the [MIT license](LICENSE). The original paper, datasets, and any third-party weights retain their own terms and are not redistributed here.

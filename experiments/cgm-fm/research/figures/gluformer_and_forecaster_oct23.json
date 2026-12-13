@@ -1,0 +1,286 @@
+{
+  "gluformer_11cell": [
+    {
+      "cohort": "cgmacros",
+      "task": "diabetes3",
+      "gluformer_tiny_win_max": 58.5,
+      "gluformer_tiny_win_meanmax": 58.8,
+      "gluformer_tiny_subj": 70.1
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "gluformer_tiny_win_max": 86.7,
+      "gluformer_tiny_win_meanmax": 86.6,
+      "gluformer_tiny_subj": 92.1
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "hyperlipidemia",
+      "gluformer_tiny_win_max": 31.2,
+      "gluformer_tiny_win_meanmax": 33.5,
+      "gluformer_tiny_subj": 45.3
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "obesity",
+      "gluformer_tiny_win_max": 63.3,
+      "gluformer_tiny_win_meanmax": 65.1,
+      "gluformer_tiny_subj": 84.3
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "gluformer_tiny_win_max": 53.4,
+      "gluformer_tiny_win_meanmax": 55.0,
+      "gluformer_tiny_subj": 65.4
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hyperlipidemia",
+      "gluformer_tiny_win_max": 31.4,
+      "gluformer_tiny_win_meanmax": 29.5,
+      "gluformer_tiny_subj": 38.5
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hypoglycemia",
+      "gluformer_tiny_win_max": 15.1,
+      "gluformer_tiny_win_meanmax": 12.9,
+      "gluformer_tiny_subj": 38.7
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "gluformer_tiny_win_max": 53.1,
+      "gluformer_tiny_win_meanmax": 51.9,
+      "gluformer_tiny_subj": 65.0
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "gluformer_tiny_win_max": 54.1,
+      "gluformer_tiny_win_meanmax": 56.0,
+      "gluformer_tiny_subj": 73.6
+    },
+    {
+      "cohort": "hall",
+      "task": "hyperlipidemia",
+      "gluformer_tiny_win_max": 17.7,
+      "gluformer_tiny_win_meanmax": 17.6,
+      "gluformer_tiny_subj": 18.2
+    },
+    {
+      "cohort": "hall",
+      "task": "glucotype_severe",
+      "gluformer_tiny_win_max": 76.3,
+      "gluformer_tiny_win_meanmax": 81.5,
+      "gluformer_tiny_subj": 93.6
+    }
+  ],
+  "track1_short_window_forecast": [
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 30,
+      "n_windows": 9397,
+      "rmse_persistence": 21.05,
+      "rmse_direct_ridge": 19.32,
+      "rmse_gluformer_tiny_zeroshot": 19.94,
+      "rmse_gluformer_tiny_calibrated": 19.32,
+      "rmse_short_forecaster_zeroshot": 19.17,
+      "rmse_short_forecaster_calibrated": 18.6,
+      "mae_short_forecaster": 12.19,
+      "swing_rmse_persistence": 27.61,
+      "swing_rmse_direct_ridge": 24.74,
+      "swing_rmse_gluformer_tiny": 24.67,
+      "swing_rmse_short_forecaster": 23.5,
+      "clarke_zone_a_persist_vs_forecaster": [
+        86.67,
+        89.16
+      ],
+      "clarke_zone_ab_persist_vs_forecaster": [
+        99.65,
+        99.57
+      ]
+    },
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 60,
+      "n_windows": 9397,
+      "rmse_persistence": 31.34,
+      "rmse_direct_ridge": 28.72,
+      "rmse_gluformer_tiny_zeroshot": 29.83,
+      "rmse_gluformer_tiny_calibrated": 28.57,
+      "rmse_short_forecaster_zeroshot": 28.97,
+      "rmse_short_forecaster_calibrated": 28.02,
+      "mae_short_forecaster": 18.71,
+      "swing_rmse_persistence": 38.2,
+      "swing_rmse_direct_ridge": 33.86,
+      "swing_rmse_gluformer_tiny": 33.55,
+      "swing_rmse_short_forecaster": 32.79,
+      "clarke_zone_a_persist_vs_forecaster": [
+        75.6,
+        78.04
+      ],
+      "clarke_zone_ab_persist_vs_forecaster": [
+        98.82,
+        98.67
+      ]
+    },
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 120,
+      "n_windows": 9397,
+      "rmse_persistence": 42.35,
+      "rmse_direct_ridge": 36.54,
+      "rmse_gluformer_tiny_zeroshot": 39.21,
+      "rmse_gluformer_tiny_calibrated": 36.24,
+      "rmse_short_forecaster_zeroshot": 36.82,
+      "rmse_short_forecaster_calibrated": 35.68,
+      "mae_short_forecaster": 24.88,
+      "swing_rmse_persistence": 51.12,
+      "swing_rmse_direct_ridge": 40.13,
+      "swing_rmse_gluformer_tiny": 39.74,
+      "swing_rmse_short_forecaster": 39.14,
+      "clarke_zone_a_persist_vs_forecaster": [
+        64.09,
+        67.03
+      ],
+      "clarke_zone_ab_persist_vs_forecaster": [
+        96.89,
+        97.24
+      ]
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 30,
+      "n_windows": 6171,
+      "rmse_persistence": 14.19,
+      "rmse_direct_ridge": 13.12,
+      "rmse_gluformer_tiny_zeroshot": 13.76,
+      "rmse_gluformer_tiny_calibrated": 13.04,
+      "rmse_short_forecaster_zeroshot": 15.02,
+      "rmse_short_forecaster_calibrated": 12.81,
+      "mae_short_forecaster": 8.69,
+      "swing_rmse_persistence": 19.73,
+      "swing_rmse_direct_ridge": 17.89,
+      "swing_rmse_gluformer_tiny": 17.44,
+      "swing_rmse_short_forecaster": 17.03,
+      "clarke_zone_a_persist_vs_forecaster": [
+        88.64,
+        90.86
+      ],
+      "clarke_zone_ab_persist_vs_forecaster": [
+        99.47,
+        99.27
+      ]
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 60,
+      "n_windows": 6171,
+      "rmse_persistence": 20.08,
+      "rmse_direct_ridge": 17.98,
+      "rmse_gluformer_tiny_zeroshot": 18.91,
+      "rmse_gluformer_tiny_calibrated": 17.87,
+      "rmse_short_forecaster_zeroshot": 22.88,
+      "rmse_short_forecaster_calibrated": 17.75,
+      "mae_short_forecaster": 12.07,
+      "swing_rmse_persistence": 26.59,
+      "swing_rmse_direct_ridge": 22.28,
+      "swing_rmse_gluformer_tiny": 21.94,
+      "swing_rmse_short_forecaster": 21.9,
+      "clarke_zone_a_persist_vs_forecaster": [
+        79.84,
+        82.79
+      ],
+      "clarke_zone_ab_persist_vs_forecaster": [
+        99.06,
+        98.44
+      ]
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 120,
+      "n_windows": 6171,
+      "rmse_persistence": 25.01,
+      "rmse_direct_ridge": 20.9,
+      "rmse_gluformer_tiny_zeroshot": 21.98,
+      "rmse_gluformer_tiny_calibrated": 20.68,
+      "rmse_short_forecaster_zeroshot": 28.62,
+      "rmse_short_forecaster_calibrated": 20.58,
+      "mae_short_forecaster": 14.54,
+      "swing_rmse_persistence": 32.7,
+      "swing_rmse_direct_ridge": 22.8,
+      "swing_rmse_gluformer_tiny": 22.39,
+      "swing_rmse_short_forecaster": 22.22,
+      "clarke_zone_a_persist_vs_forecaster": [
+        71.24,
+        75.32
+      ],
+      "clarke_zone_ab_persist_vs_forecaster": [
+        98.54,
+        97.42
+      ]
+    }
+  ],
+  "track2_ir_comparison": [
+    {
+      "cohort": "cgmacros",
+      "n_subjects": 45,
+      "n_pos": 32,
+      "window_24h": {
+        "control_6stat": 90.94,
+        "direct_no_encoder": 90.31,
+        "gluformer_tiny_128d": 88.33,
+        "jepa_pure_128d": 91.8,
+        "cgmfm_v3": 93.43
+      },
+      "multiday_5d": {
+        "control_6stat": 93.15,
+        "direct_no_encoder": 95.68,
+        "gluformer_tiny_128d": 94.59,
+        "jepa_pure_128d": 95.75,
+        "cgmfm_v3": 95.88
+      }
+    },
+    {
+      "cohort": "hall",
+      "n_subjects": 56,
+      "n_pos": 23,
+      "window_24h": {
+        "control_6stat": 61.27,
+        "direct_no_encoder": 57.65,
+        "gluformer_tiny_128d": 51.17,
+        "jepa_pure_128d": 63.61,
+        "cgmfm_v3": 68.44
+      },
+      "multiday_5d": {
+        "control_6stat": 76.86,
+        "direct_no_encoder": 72.58,
+        "gluformer_tiny_128d": 70.68,
+        "jepa_pure_128d": 75.27,
+        "cgmfm_v3": 80.88
+      }
+    },
+    {
+      "cohort": "shanghai_split",
+      "n_subjects": 32,
+      "n_pos": 20,
+      "window_24h": {
+        "control_6stat": 57.69,
+        "direct_no_encoder": 51.25,
+        "gluformer_tiny_128d": 49.63,
+        "jepa_pure_128d": 49.52,
+        "cgmfm_v3": 46.07
+      },
+      "multiday_5d": {
+        "control_6stat": 73.26,
+        "direct_no_encoder": 75.03,
+        "gluformer_tiny_128d": 69.46,
+        "jepa_pure_128d": 71.22,
+        "cgmfm_v3": 80.98
+      }
+    }
+  ]
+}

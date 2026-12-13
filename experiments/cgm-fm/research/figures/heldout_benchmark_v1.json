@@ -1,0 +1,448 @@
+{
+  "benchmark_version": "heldout_benchmark_v1",
+  "n_eval_subjects": 144,
+  "demographics_summary": {
+    "by_cohort_counts": {
+      "cgmacros": 45,
+      "hall": 57,
+      "shanghai_split": 42
+    },
+    "sex_counts": {
+      "Unknown": 57,
+      "F": 51,
+      "M": 36
+    },
+    "race_counts": {
+      "Unknown": 57,
+      "East Asian (Chinese)": 42,
+      "Hispanic/Latino": 34,
+      "White": 7,
+      "Black / African American": 4
+    },
+    "age_range": [
+      18.0,
+      78.0,
+      51.1
+    ]
+  },
+  "track1_forecasting": [
+    {
+      "cohort": "cgmacros",
+      "input_hours": 2,
+      "horizon_min": 30,
+      "n_windows": 10430,
+      "n_swing_windows": 3091,
+      "rmse_persistence": 20.83,
+      "rmse_damped_trend": 22.07,
+      "rmse_direct_ridge": 19.15,
+      "rmse_encoder_plus_lookback": 19.0,
+      "mae_direct_ridge": 12.63,
+      "mae_encoder_plus_lookback": 12.66,
+      "swing_rmse_persistence": 27.19,
+      "swing_rmse_direct_ridge": 24.42,
+      "swing_rmse_encoder_plus_lookback": 24.44
+    },
+    {
+      "cohort": "cgmacros",
+      "input_hours": 2,
+      "horizon_min": 60,
+      "n_windows": 9927,
+      "n_swing_windows": 2913,
+      "rmse_persistence": 31.08,
+      "rmse_damped_trend": 37.72,
+      "rmse_direct_ridge": 28.48,
+      "rmse_encoder_plus_lookback": 27.36,
+      "mae_direct_ridge": 19.05,
+      "mae_encoder_plus_lookback": 18.47,
+      "swing_rmse_persistence": 37.74,
+      "swing_rmse_direct_ridge": 33.48,
+      "swing_rmse_encoder_plus_lookback": 32.48
+    },
+    {
+      "cohort": "cgmacros",
+      "input_hours": 2,
+      "horizon_min": 120,
+      "n_windows": 9407,
+      "n_swing_windows": 2714,
+      "rmse_persistence": 42.34,
+      "rmse_damped_trend": 61.44,
+      "rmse_direct_ridge": 36.52,
+      "rmse_encoder_plus_lookback": 33.88,
+      "mae_direct_ridge": 25.29,
+      "mae_encoder_plus_lookback": 23.55,
+      "swing_rmse_persistence": 51.1,
+      "swing_rmse_direct_ridge": 40.11,
+      "swing_rmse_encoder_plus_lookback": 37.41
+    },
+    {
+      "cohort": "cgmacros",
+      "input_hours": 6,
+      "horizon_min": 30,
+      "n_windows": 8387,
+      "n_swing_windows": 2859,
+      "rmse_persistence": 22.6,
+      "rmse_damped_trend": 23.82,
+      "rmse_direct_ridge": 20.41,
+      "rmse_encoder_plus_lookback": 20.53,
+      "mae_direct_ridge": 13.96,
+      "mae_encoder_plus_lookback": 14.08,
+      "swing_rmse_persistence": 27.73,
+      "swing_rmse_direct_ridge": 24.51,
+      "swing_rmse_encoder_plus_lookback": 24.87
+    },
+    {
+      "cohort": "cgmacros",
+      "input_hours": 6,
+      "horizon_min": 60,
+      "n_windows": 7890,
+      "n_swing_windows": 2681,
+      "rmse_persistence": 34.0,
+      "rmse_damped_trend": 41.05,
+      "rmse_direct_ridge": 30.23,
+      "rmse_encoder_plus_lookback": 29.77,
+      "mae_direct_ridge": 20.88,
+      "mae_encoder_plus_lookback": 20.74,
+      "swing_rmse_persistence": 38.54,
+      "swing_rmse_direct_ridge": 33.25,
+      "swing_rmse_encoder_plus_lookback": 33.03
+    },
+    {
+      "cohort": "cgmacros",
+      "input_hours": 6,
+      "horizon_min": 120,
+      "n_windows": 7375,
+      "n_swing_windows": 2481,
+      "rmse_persistence": 46.66,
+      "rmse_damped_trend": 67.22,
+      "rmse_direct_ridge": 38.15,
+      "rmse_encoder_plus_lookback": 36.93,
+      "mae_direct_ridge": 27.14,
+      "mae_encoder_plus_lookback": 26.4,
+      "swing_rmse_persistence": 52.43,
+      "swing_rmse_direct_ridge": 39.08,
+      "swing_rmse_encoder_plus_lookback": 37.93
+    },
+    {
+      "cohort": "hall",
+      "input_hours": 2,
+      "horizon_min": 30,
+      "n_windows": 7298,
+      "n_swing_windows": 1548,
+      "rmse_persistence": 14.27,
+      "rmse_damped_trend": 16.3,
+      "rmse_direct_ridge": 13.19,
+      "rmse_encoder_plus_lookback": 13.16,
+      "mae_direct_ridge": 9.02,
+      "mae_encoder_plus_lookback": 8.98,
+      "swing_rmse_persistence": 19.53,
+      "swing_rmse_direct_ridge": 17.75,
+      "swing_rmse_encoder_plus_lookback": 17.83
+    },
+    {
+      "cohort": "hall",
+      "input_hours": 2,
+      "horizon_min": 60,
+      "n_windows": 6878,
+      "n_swing_windows": 1466,
+      "rmse_persistence": 20.01,
+      "rmse_damped_trend": 27.59,
+      "rmse_direct_ridge": 17.98,
+      "rmse_encoder_plus_lookback": 17.6,
+      "mae_direct_ridge": 12.4,
+      "mae_encoder_plus_lookback": 12.07,
+      "swing_rmse_persistence": 26.12,
+      "swing_rmse_direct_ridge": 22.08,
+      "swing_rmse_encoder_plus_lookback": 21.83
+    },
+    {
+      "cohort": "hall",
+      "input_hours": 2,
+      "horizon_min": 120,
+      "n_windows": 6404,
+      "n_swing_windows": 1347,
+      "rmse_persistence": 25.34,
+      "rmse_damped_trend": 44.58,
+      "rmse_direct_ridge": 21.14,
+      "rmse_encoder_plus_lookback": 20.43,
+      "mae_direct_ridge": 14.93,
+      "mae_encoder_plus_lookback": 14.35,
+      "swing_rmse_persistence": 33.1,
+      "swing_rmse_direct_ridge": 22.9,
+      "swing_rmse_encoder_plus_lookback": 22.41
+    },
+    {
+      "cohort": "hall",
+      "input_hours": 6,
+      "horizon_min": 30,
+      "n_windows": 5491,
+      "n_swing_windows": 1339,
+      "rmse_persistence": 15.53,
+      "rmse_damped_trend": 17.64,
+      "rmse_direct_ridge": 14.02,
+      "rmse_encoder_plus_lookback": 14.19,
+      "mae_direct_ridge": 9.87,
+      "mae_encoder_plus_lookback": 9.9,
+      "swing_rmse_persistence": 20.07,
+      "swing_rmse_direct_ridge": 17.82,
+      "swing_rmse_encoder_plus_lookback": 18.22
+    },
+    {
+      "cohort": "hall",
+      "input_hours": 6,
+      "horizon_min": 60,
+      "n_windows": 5121,
+      "n_swing_windows": 1264,
+      "rmse_persistence": 21.92,
+      "rmse_damped_trend": 30.01,
+      "rmse_direct_ridge": 19.1,
+      "rmse_encoder_plus_lookback": 19.05,
+      "mae_direct_ridge": 13.57,
+      "mae_encoder_plus_lookback": 13.42,
+      "swing_rmse_persistence": 27.17,
+      "swing_rmse_direct_ridge": 22.35,
+      "swing_rmse_encoder_plus_lookback": 22.51
+    },
+    {
+      "cohort": "hall",
+      "input_hours": 6,
+      "horizon_min": 120,
+      "n_windows": 4720,
+      "n_swing_windows": 1166,
+      "rmse_persistence": 27.73,
+      "rmse_damped_trend": 48.64,
+      "rmse_direct_ridge": 22.02,
+      "rmse_encoder_plus_lookback": 21.96,
+      "mae_direct_ridge": 15.91,
+      "mae_encoder_plus_lookback": 15.74,
+      "swing_rmse_persistence": 34.29,
+      "swing_rmse_direct_ridge": 23.07,
+      "swing_rmse_encoder_plus_lookback": 22.96
+    }
+  ],
+  "track2_insulin_resistance": [
+    {
+      "cohort": "cgmacros",
+      "label": "IR (HOMA>=2.5 / SSPG>=120)",
+      "n_subjects": 45,
+      "n_pos": 32,
+      "n_windows": 523,
+      "window_24h_pr_auc": {
+        "control_6stat": 90.94,
+        "direct_classifier_no_encoder": 90.31,
+        "pure_encoder_128d": 91.29,
+        "cgmfm_v3": 93.61
+      },
+      "multiday_5d_pr_auc": {
+        "control_6stat": 93.15,
+        "direct_classifier_no_encoder": 95.68,
+        "pure_encoder_128d": 94.0,
+        "cgmfm_v3": 96.23
+      }
+    },
+    {
+      "cohort": "cgmacros",
+      "label": "IR_GlucoFM (HOMA>2.9 / SSPG>120)",
+      "n_subjects": 45,
+      "n_pos": 32,
+      "n_windows": 523,
+      "window_24h_pr_auc": {
+        "control_6stat": 90.94,
+        "direct_classifier_no_encoder": 90.31,
+        "pure_encoder_128d": 91.29,
+        "cgmfm_v3": 93.61
+      },
+      "multiday_5d_pr_auc": {
+        "control_6stat": 93.15,
+        "direct_classifier_no_encoder": 95.68,
+        "pure_encoder_128d": 94.0,
+        "cgmfm_v3": 96.23
+      }
+    },
+    {
+      "cohort": "hall",
+      "label": "IR (HOMA>=2.5 / SSPG>=120)",
+      "n_subjects": 56,
+      "n_pos": 23,
+      "n_windows": 457,
+      "window_24h_pr_auc": {
+        "control_6stat": 61.27,
+        "direct_classifier_no_encoder": 57.65,
+        "pure_encoder_128d": 60.87,
+        "cgmfm_v3": 68.96
+      },
+      "multiday_5d_pr_auc": {
+        "control_6stat": 76.86,
+        "direct_classifier_no_encoder": 72.58,
+        "pure_encoder_128d": 74.45,
+        "cgmfm_v3": 79.85
+      }
+    },
+    {
+      "cohort": "hall",
+      "label": "IR_GlucoFM (HOMA>2.9 / SSPG>120)",
+      "n_subjects": 56,
+      "n_pos": 21,
+      "n_windows": 457,
+      "window_24h_pr_auc": {
+        "control_6stat": 58.51,
+        "direct_classifier_no_encoder": 52.84,
+        "pure_encoder_128d": 59.04,
+        "cgmfm_v3": 64.72
+      },
+      "multiday_5d_pr_auc": {
+        "control_6stat": 74.71,
+        "direct_classifier_no_encoder": 70.53,
+        "pure_encoder_128d": 70.79,
+        "cgmfm_v3": 73.34
+      }
+    },
+    {
+      "cohort": "shanghai_split",
+      "label": "IR (HOMA>=2.5 / SSPG>=120)",
+      "n_subjects": 32,
+      "n_pos": 20,
+      "n_windows": 449,
+      "window_24h_pr_auc": {
+        "control_6stat": 57.69,
+        "direct_classifier_no_encoder": 51.25,
+        "pure_encoder_128d": 48.97,
+        "cgmfm_v3": 46.71
+      },
+      "multiday_5d_pr_auc": {
+        "control_6stat": 73.26,
+        "direct_classifier_no_encoder": 75.03,
+        "pure_encoder_128d": 70.29,
+        "cgmfm_v3": 82.55
+      }
+    },
+    {
+      "cohort": "shanghai_split",
+      "label": "IR_GlucoFM (HOMA>2.9 / SSPG>120)",
+      "n_subjects": 32,
+      "n_pos": 19,
+      "n_windows": 449,
+      "window_24h_pr_auc": {
+        "control_6stat": 58.47,
+        "direct_classifier_no_encoder": 53.33,
+        "pure_encoder_128d": 49.0,
+        "cgmfm_v3": 47.49
+      },
+      "multiday_5d_pr_auc": {
+        "control_6stat": 69.49,
+        "direct_classifier_no_encoder": 69.31,
+        "pure_encoder_128d": 64.59,
+        "cgmfm_v3": 76.73
+      }
+    }
+  ],
+  "demographic_subgroups": [
+    {
+      "cohort": "cgmacros",
+      "grouping": "sex",
+      "subgroup": "F",
+      "n": 29,
+      "n_pos": 21,
+      "pr_auc": 97.7,
+      "roc_auc": 93.5
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "sex",
+      "subgroup": "M",
+      "n": 16,
+      "n_pos": 11,
+      "pr_auc": 91.2,
+      "roc_auc": 81.8
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "age_group",
+      "subgroup": "<50",
+      "n": 20,
+      "n_pos": 13,
+      "pr_auc": 97.9,
+      "roc_auc": 95.6
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "age_group",
+      "subgroup": ">=50",
+      "n": 25,
+      "n_pos": 19,
+      "pr_auc": 95.4,
+      "roc_auc": 85.1
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "race",
+      "subgroup": "Hispanic/Latino",
+      "n": 34,
+      "n_pos": 29,
+      "pr_auc": 96.7,
+      "roc_auc": 83.4
+    },
+    {
+      "cohort": "hall",
+      "grouping": "age_group",
+      "subgroup": "<50",
+      "n": 22,
+      "n_pos": 7,
+      "pr_auc": 63.6,
+      "roc_auc": 80.0
+    },
+    {
+      "cohort": "hall",
+      "grouping": "age_group",
+      "subgroup": ">=50",
+      "n": 34,
+      "n_pos": 16,
+      "pr_auc": 77.4,
+      "roc_auc": 79.9
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "sex",
+      "subgroup": "F",
+      "n": 16,
+      "n_pos": 10,
+      "pr_auc": 78.3,
+      "roc_auc": 56.7
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "sex",
+      "subgroup": "M",
+      "n": 16,
+      "n_pos": 10,
+      "pr_auc": 81.3,
+      "roc_auc": 68.3
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "age_group",
+      "subgroup": "<50",
+      "n": 9,
+      "n_pos": 5,
+      "pr_auc": 84.4,
+      "roc_auc": 70.0
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "age_group",
+      "subgroup": ">=50",
+      "n": 23,
+      "n_pos": 15,
+      "pr_auc": 73.4,
+      "roc_auc": 56.7
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "race",
+      "subgroup": "East Asian (Chinese)",
+      "n": 32,
+      "n_pos": 20,
+      "pr_auc": 77.9,
+      "roc_auc": 61.7
+    }
+  ]
+}
