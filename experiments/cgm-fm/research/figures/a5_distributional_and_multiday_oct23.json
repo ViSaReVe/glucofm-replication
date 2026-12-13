@@ -1,0 +1,325 @@
+{
+  "table3_cadence_aware_summary": {
+    "win_raw128_mean": 55.55,
+    "win_v3_mean": 54.57,
+    "subj_raw128_mean": 65.87,
+    "subj_v3_mean": 64.37,
+    "glucofm_table3_mean": 55.41
+  },
+  "table3_cadence_aware_cells": [
+    {
+      "cohort": "cgmacros",
+      "task": "diabetes3",
+      "glucofm": 65.9,
+      "win_raw128": 62.5,
+      "win_v3": 62.9,
+      "subj_raw128": 75.4,
+      "subj_v3": 72.4
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "glucofm": 91.9,
+      "win_raw128": 86.4,
+      "win_v3": 89.4,
+      "subj_raw128": 94.5,
+      "subj_v3": 94.8
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "hyperlipidemia",
+      "glucofm": 36.1,
+      "win_raw128": 38.9,
+      "win_v3": 31.9,
+      "subj_raw128": 52.6,
+      "subj_v3": 49.2
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "obesity",
+      "glucofm": 64.9,
+      "win_raw128": 64.9,
+      "win_v3": 67.4,
+      "subj_raw128": 78.9,
+      "subj_v3": 80.6
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "glucofm": 67.0,
+      "win_raw128": 65.3,
+      "win_v3": 57.3,
+      "subj_raw128": 71.4,
+      "subj_v3": 68.1
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hyperlipidemia",
+      "glucofm": 33.5,
+      "win_raw128": 42.7,
+      "win_v3": 37.0,
+      "subj_raw128": 49.4,
+      "subj_v3": 44.0
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hypoglycemia",
+      "glucofm": 21.1,
+      "win_raw128": 16.8,
+      "win_v3": 17.3,
+      "subj_raw128": 31.2,
+      "subj_v3": 31.7
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "glucofm": 66.2,
+      "win_raw128": 60.5,
+      "win_v3": 69.0,
+      "subj_raw128": 63.4,
+      "subj_v3": 69.1
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "glucofm": 60.2,
+      "win_raw128": 59.7,
+      "win_v3": 64.3,
+      "subj_raw128": 76.4,
+      "subj_v3": 69.3
+    },
+    {
+      "cohort": "hall",
+      "task": "hyperlipidemia",
+      "glucofm": 14.4,
+      "win_raw128": 25.1,
+      "win_v3": 16.2,
+      "subj_raw128": 32.4,
+      "subj_v3": 32.4
+    },
+    {
+      "cohort": "hall",
+      "task": "glucotype_severe",
+      "glucofm": 88.3,
+      "win_raw128": 88.2,
+      "win_v3": 87.6,
+      "subj_raw128": 99.0,
+      "subj_v3": 96.5
+    }
+  ],
+  "heldout_track2_5day_ir": [
+    {
+      "cohort": "cgmacros",
+      "n_subjects": 45,
+      "n_pos": 32,
+      "scores_5d": {
+        "control_6stat": {
+          "pr_auc": 93.15,
+          "roc_auc": 82.57
+        },
+        "direct_no_encoder": {
+          "pr_auc": 95.68,
+          "roc_auc": 88.63
+        },
+        "a3_v3_uniform_mean": {
+          "pr_auc": 96.23,
+          "roc_auc": 89.87
+        },
+        "a3_v3_excursion_weighted": {
+          "pr_auc": 96.3,
+          "roc_auc": 90.16
+        },
+        "dual_a3_a5_v3_excursion_weighted": {
+          "pr_auc": 96.49,
+          "roc_auc": 91.29
+        }
+      }
+    },
+    {
+      "cohort": "hall",
+      "n_subjects": 56,
+      "n_pos": 23,
+      "scores_5d": {
+        "control_6stat": {
+          "pr_auc": 76.86,
+          "roc_auc": 79.55
+        },
+        "direct_no_encoder": {
+          "pr_auc": 72.58,
+          "roc_auc": 74.74
+        },
+        "a3_v3_uniform_mean": {
+          "pr_auc": 79.85,
+          "roc_auc": 81.44
+        },
+        "a3_v3_excursion_weighted": {
+          "pr_auc": 79.35,
+          "roc_auc": 81.51
+        },
+        "dual_a3_a5_v3_excursion_weighted": {
+          "pr_auc": 80.79,
+          "roc_auc": 82.59
+        }
+      }
+    },
+    {
+      "cohort": "shanghai_split",
+      "n_subjects": 32,
+      "n_pos": 20,
+      "scores_5d": {
+        "control_6stat": {
+          "pr_auc": 73.26,
+          "roc_auc": 50.42
+        },
+        "direct_no_encoder": {
+          "pr_auc": 75.03,
+          "roc_auc": 52.92
+        },
+        "a3_v3_uniform_mean": {
+          "pr_auc": 82.55,
+          "roc_auc": 63.75
+        },
+        "a3_v3_excursion_weighted": {
+          "pr_auc": 85.18,
+          "roc_auc": 68.08
+        },
+        "dual_a3_a5_v3_excursion_weighted": {
+          "pr_auc": 83.11,
+          "roc_auc": 65.42
+        }
+      }
+    }
+  ],
+  "heldout_track2_3cohort_mean": {
+    "control_6stat": {
+      "pr_auc": 81.09,
+      "roc_auc": 70.85
+    },
+    "direct_no_encoder": {
+      "pr_auc": 81.1,
+      "roc_auc": 72.1
+    },
+    "a3_v3_uniform_mean": {
+      "pr_auc": 86.21,
+      "roc_auc": 78.35
+    },
+    "a3_v3_excursion_weighted": {
+      "pr_auc": 86.94,
+      "roc_auc": 79.92
+    },
+    "dual_a3_a5_v3_excursion_weighted": {
+      "pr_auc": 86.8,
+      "roc_auc": 79.77
+    }
+  },
+  "demographic_subgroups": [
+    {
+      "cohort": "cgmacros",
+      "grouping": "sex",
+      "subgroup": "F",
+      "n": 29,
+      "n_pos": 21,
+      "pr_auc": 98.0,
+      "roc_auc": 94.0
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "sex",
+      "subgroup": "M",
+      "n": 16,
+      "n_pos": 11,
+      "pr_auc": 91.2,
+      "roc_auc": 81.8
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "age_group",
+      "subgroup": "<50",
+      "n": 20,
+      "n_pos": 13,
+      "pr_auc": 97.9,
+      "roc_auc": 95.6
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "age_group",
+      "subgroup": ">=50",
+      "n": 25,
+      "n_pos": 19,
+      "pr_auc": 95.4,
+      "roc_auc": 85.1
+    },
+    {
+      "cohort": "cgmacros",
+      "grouping": "race",
+      "subgroup": "Hispanic/Latino",
+      "n": 34,
+      "n_pos": 29,
+      "pr_auc": 96.7,
+      "roc_auc": 83.4
+    },
+    {
+      "cohort": "hall",
+      "grouping": "age_group",
+      "subgroup": "<50",
+      "n": 22,
+      "n_pos": 7,
+      "pr_auc": 68.3,
+      "roc_auc": 81.0
+    },
+    {
+      "cohort": "hall",
+      "grouping": "age_group",
+      "subgroup": ">=50",
+      "n": 34,
+      "n_pos": 16,
+      "pr_auc": 77.6,
+      "roc_auc": 80.2
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "sex",
+      "subgroup": "F",
+      "n": 16,
+      "n_pos": 10,
+      "pr_auc": 84.1,
+      "roc_auc": 66.7
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "sex",
+      "subgroup": "M",
+      "n": 16,
+      "n_pos": 10,
+      "pr_auc": 83.8,
+      "roc_auc": 73.3
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "age_group",
+      "subgroup": "<50",
+      "n": 9,
+      "n_pos": 5,
+      "pr_auc": 84.4,
+      "roc_auc": 70.0
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "age_group",
+      "subgroup": ">=50",
+      "n": 23,
+      "n_pos": 15,
+      "pr_auc": 78.0,
+      "roc_auc": 62.5
+    },
+    {
+      "cohort": "shanghai_split",
+      "grouping": "race",
+      "subgroup": "East Asian (Chinese)",
+      "n": 32,
+      "n_pos": 20,
+      "pr_auc": 81.0,
+      "roc_auc": 67.5
+    }
+  ]
+}

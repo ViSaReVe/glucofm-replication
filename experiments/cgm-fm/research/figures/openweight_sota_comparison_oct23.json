@@ -1,0 +1,410 @@
+{
+  "table3_summary": {
+    "mantisv2_local_win_mean": 52.84,
+    "mantisv2_paper_win_mean": 53.71,
+    "chronos2_small_local_win_mean": 45.37,
+    "chronos2_small_paper_win_mean": 46.51,
+    "cgmfm_raw128_win_mean": 55.72,
+    "cgmfm_h32_win_mean": 56.18,
+    "glucofm_paper_win_mean": 55.41
+  },
+  "table3_cells": [
+    {
+      "cohort": "cgmacros",
+      "task": "diabetes3",
+      "mantisv2_local_win": 62.9,
+      "mantisv2_paper_table3": 63.6,
+      "mantisv2_local_subj": 73.8,
+      "chronos2_small_local_win": 54.2,
+      "chronos2_small_paper_table3": 51.6,
+      "chronos2_small_local_subj": 77.9,
+      "cgmfm_raw128_win": 62.5,
+      "cgmfm_h32_win": 62.7,
+      "glucofm_paper_table3": 65.9
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "mantisv2_local_win": 88.7,
+      "mantisv2_paper_table3": 91.2,
+      "mantisv2_local_subj": 95.5,
+      "chronos2_small_local_win": 82.6,
+      "chronos2_small_paper_table3": 82.7,
+      "chronos2_small_local_subj": 88.4,
+      "cgmfm_raw128_win": 86.4,
+      "cgmfm_h32_win": 90.7,
+      "glucofm_paper_table3": 91.9
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "hyperlipidemia",
+      "mantisv2_local_win": 32.3,
+      "mantisv2_paper_table3": 30.3,
+      "mantisv2_local_subj": 46.6,
+      "chronos2_small_local_win": 27.8,
+      "chronos2_small_paper_table3": 30.5,
+      "chronos2_small_local_subj": 56.6,
+      "cgmfm_raw128_win": 38.9,
+      "cgmfm_h32_win": 41.0,
+      "glucofm_paper_table3": 36.1
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "obesity",
+      "mantisv2_local_win": 64.9,
+      "mantisv2_paper_table3": 62.8,
+      "mantisv2_local_subj": 80.6,
+      "chronos2_small_local_win": 61.6,
+      "chronos2_small_paper_table3": 56.0,
+      "chronos2_small_local_subj": 73.1,
+      "cgmfm_raw128_win": 64.9,
+      "cgmfm_h32_win": 71.2,
+      "glucofm_paper_table3": 64.9
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "mantisv2_local_win": 65.6,
+      "mantisv2_paper_table3": 64.1,
+      "mantisv2_local_subj": 80.8,
+      "chronos2_small_local_win": 61.3,
+      "chronos2_small_paper_table3": 65.0,
+      "chronos2_small_local_subj": 76.9,
+      "cgmfm_raw128_win": 65.3,
+      "cgmfm_h32_win": 63.6,
+      "glucofm_paper_table3": 67.0
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hyperlipidemia",
+      "mantisv2_local_win": 34.3,
+      "mantisv2_paper_table3": 33.3,
+      "mantisv2_local_subj": 45.3,
+      "chronos2_small_local_win": 31.3,
+      "chronos2_small_paper_table3": 34.8,
+      "chronos2_small_local_subj": 40.5,
+      "cgmfm_raw128_win": 42.7,
+      "cgmfm_h32_win": 39.1,
+      "glucofm_paper_table3": 33.5
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "hypoglycemia",
+      "mantisv2_local_win": 18.2,
+      "mantisv2_paper_table3": 22.0,
+      "mantisv2_local_subj": 52.0,
+      "chronos2_small_local_win": 18.4,
+      "chronos2_small_paper_table3": 16.0,
+      "chronos2_small_local_subj": 30.5,
+      "cgmfm_raw128_win": 16.8,
+      "cgmfm_h32_win": 15.3,
+      "glucofm_paper_table3": 21.1
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "mantisv2_local_win": 54.4,
+      "mantisv2_paper_table3": 57.7,
+      "mantisv2_local_subj": 59.0,
+      "chronos2_small_local_win": 46.3,
+      "chronos2_small_paper_table3": 51.7,
+      "chronos2_small_local_subj": 52.8,
+      "cgmfm_raw128_win": 60.5,
+      "cgmfm_h32_win": 68.8,
+      "glucofm_paper_table3": 66.2
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "mantisv2_local_win": 55.7,
+      "mantisv2_paper_table3": 59.3,
+      "mantisv2_local_subj": 57.1,
+      "chronos2_small_local_win": 40.0,
+      "chronos2_small_paper_table3": 44.9,
+      "chronos2_small_local_subj": 47.6,
+      "cgmfm_raw128_win": 59.7,
+      "cgmfm_h32_win": 64.0,
+      "glucofm_paper_table3": 60.2
+    },
+    {
+      "cohort": "hall",
+      "task": "hyperlipidemia",
+      "mantisv2_local_win": 22.5,
+      "mantisv2_paper_table3": 25.0,
+      "mantisv2_local_subj": 42.8,
+      "chronos2_small_local_win": 25.9,
+      "chronos2_small_paper_table3": 24.2,
+      "chronos2_small_local_subj": 41.3,
+      "cgmfm_raw128_win": 25.1,
+      "cgmfm_h32_win": 13.7,
+      "glucofm_paper_table3": 14.4
+    },
+    {
+      "cohort": "hall",
+      "task": "glucotype_severe",
+      "mantisv2_local_win": 81.7,
+      "mantisv2_paper_table3": 81.5,
+      "mantisv2_local_subj": 86.9,
+      "chronos2_small_local_win": 49.7,
+      "chronos2_small_paper_table3": 54.2,
+      "chronos2_small_local_subj": 78.1,
+      "cgmfm_raw128_win": 88.2,
+      "cgmfm_h32_win": 87.9,
+      "glucofm_paper_table3": 88.3
+    }
+  ],
+  "table5_transfer": {
+    "CGMacros->Hall": {
+      "diabetes": {
+        "MantisV2": {
+          "pr": 41.0,
+          "roc": 59.5
+        },
+        "Chronos2_small": {
+          "pr": 41.6,
+          "roc": 57.8
+        },
+        "CGM-FM_H32": {
+          "pr": 70.4,
+          "roc": 78.2
+        },
+        "GlucoFM_paper": {
+          "pr": 63.3,
+          "roc": 78.2
+        }
+      },
+      "insulin_resistance": {
+        "MantisV2": {
+          "pr": 47.1,
+          "roc": 63.5
+        },
+        "Chronos2_small": {
+          "pr": 37.7,
+          "roc": 55.5
+        },
+        "CGM-FM_H32": {
+          "pr": 62.7,
+          "roc": 72.9
+        },
+        "GlucoFM_paper": {
+          "pr": 61.7,
+          "roc": 72.5
+        }
+      }
+    },
+    "Hall->CGMacros": {
+      "diabetes": {
+        "MantisV2": {
+          "pr": 85.4,
+          "roc": 77.2
+        },
+        "Chronos2_small": {
+          "pr": 74.7,
+          "roc": 58.3
+        },
+        "CGM-FM_H32": {
+          "pr": 90.5,
+          "roc": 82.7
+        },
+        "GlucoFM_paper": {
+          "pr": 88.8,
+          "roc": 81.3
+        }
+      },
+      "insulin_resistance": {
+        "MantisV2": {
+          "pr": 79.7,
+          "roc": 59.8
+        },
+        "Chronos2_small": {
+          "pr": 79.7,
+          "roc": 64.1
+        },
+        "CGM-FM_H32": {
+          "pr": 91.4,
+          "roc": 82.4
+        },
+        "GlucoFM_paper": {
+          "pr": 90.0,
+          "roc": 78.8
+        }
+      }
+    }
+  },
+  "heldout_track1_forecasting": [
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 30,
+      "chronos2_small_zeroshot_rmse": 23.67,
+      "chronos2_small_calibrated_rmse": 19.42,
+      "chronos2_small_swing_rmse": 32.43,
+      "cgmfm_profile_zeroshot_rmse": 19.32,
+      "cgmfm_profile_calibrated_rmse": 18.59,
+      "cgmfm_profile_swing_rmse": 23.65
+    },
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 60,
+      "chronos2_small_zeroshot_rmse": 37.17,
+      "chronos2_small_calibrated_rmse": 28.61,
+      "chronos2_small_swing_rmse": 51.37,
+      "cgmfm_profile_zeroshot_rmse": 27.74,
+      "cgmfm_profile_calibrated_rmse": 26.75,
+      "cgmfm_profile_swing_rmse": 31.36
+    },
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 120,
+      "chronos2_small_zeroshot_rmse": 47.45,
+      "chronos2_small_calibrated_rmse": 36.4,
+      "chronos2_small_swing_rmse": 65.21,
+      "cgmfm_profile_zeroshot_rmse": 34.03,
+      "cgmfm_profile_calibrated_rmse": 32.51,
+      "cgmfm_profile_swing_rmse": 35.83
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 30,
+      "chronos2_small_zeroshot_rmse": 15.29,
+      "chronos2_small_calibrated_rmse": 12.96,
+      "chronos2_small_swing_rmse": 21.04,
+      "cgmfm_profile_zeroshot_rmse": 13.35,
+      "cgmfm_profile_calibrated_rmse": 12.82,
+      "cgmfm_profile_swing_rmse": 17.3
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 60,
+      "chronos2_small_zeroshot_rmse": 22.59,
+      "chronos2_small_calibrated_rmse": 17.79,
+      "chronos2_small_swing_rmse": 32.54,
+      "cgmfm_profile_zeroshot_rmse": 18.01,
+      "cgmfm_profile_calibrated_rmse": 17.31,
+      "cgmfm_profile_swing_rmse": 21.48
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 120,
+      "chronos2_small_zeroshot_rmse": 26.66,
+      "chronos2_small_calibrated_rmse": 20.83,
+      "chronos2_small_swing_rmse": 38.73,
+      "cgmfm_profile_zeroshot_rmse": 20.44,
+      "cgmfm_profile_calibrated_rmse": 19.88,
+      "cgmfm_profile_swing_rmse": 22.0
+    }
+  ],
+  "heldout_track2_5day_ir": [
+    {
+      "cohort": "cgmacros",
+      "n_subjects": 45,
+      "window_24h": {
+        "MantisV2": 89.45,
+        "Chronos2_small": 80.33
+      },
+      "multiday_5d": {
+        "MantisV2": {
+          "pr_auc": 96.08,
+          "roc_auc": 89.68
+        },
+        "Chronos2_small": {
+          "pr_auc": 89.42,
+          "roc_auc": 77.13
+        },
+        "CGM-FM_excursion_weighted": {
+          "pr_auc": 96.3,
+          "roc_auc": 90.16
+        },
+        "Direct_no_encoder": {
+          "pr_auc": 95.68,
+          "roc_auc": 88.63
+        },
+        "Control_6stat": {
+          "pr_auc": 93.15,
+          "roc_auc": 82.57
+        }
+      }
+    },
+    {
+      "cohort": "hall",
+      "n_subjects": 56,
+      "window_24h": {
+        "MantisV2": 61.85,
+        "Chronos2_small": 51.13
+      },
+      "multiday_5d": {
+        "MantisV2": {
+          "pr_auc": 68.48,
+          "roc_auc": 65.63
+        },
+        "Chronos2_small": {
+          "pr_auc": 48.37,
+          "roc_auc": 43.66
+        },
+        "CGM-FM_excursion_weighted": {
+          "pr_auc": 79.35,
+          "roc_auc": 81.51
+        },
+        "Direct_no_encoder": {
+          "pr_auc": 72.58,
+          "roc_auc": 74.74
+        },
+        "Control_6stat": {
+          "pr_auc": 76.86,
+          "roc_auc": 79.55
+        }
+      }
+    },
+    {
+      "cohort": "shanghai_split",
+      "n_subjects": 32,
+      "window_24h": {
+        "MantisV2": 55.72,
+        "Chronos2_small": 49.75
+      },
+      "multiday_5d": {
+        "MantisV2": {
+          "pr_auc": 82.34,
+          "roc_auc": 67.92
+        },
+        "Chronos2_small": {
+          "pr_auc": 71.52,
+          "roc_auc": 48.5
+        },
+        "CGM-FM_excursion_weighted": {
+          "pr_auc": 85.18,
+          "roc_auc": 68.08
+        },
+        "Direct_no_encoder": {
+          "pr_auc": 75.03,
+          "roc_auc": 52.92
+        },
+        "Control_6stat": {
+          "pr_auc": 73.26,
+          "roc_auc": 50.42
+        }
+      }
+    }
+  ],
+  "heldout_track2_3cohort_mean": {
+    "MantisV2": {
+      "pr_auc": 82.3,
+      "roc_auc": 74.41
+    },
+    "Chronos2_small": {
+      "pr_auc": 69.77,
+      "roc_auc": 56.43
+    },
+    "Control_6stat": {
+      "pr_auc": 81.09,
+      "roc_auc": 70.85
+    },
+    "Direct_no_encoder": {
+      "pr_auc": 81.1,
+      "roc_auc": 72.1
+    },
+    "CGM-FM_excursion_weighted": {
+      "pr_auc": 86.94,
+      "roc_auc": 79.92
+    }
+  }
+}

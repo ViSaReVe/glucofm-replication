@@ -1,0 +1,598 @@
+{
+  "pillar_a_table5_transfer": {
+    "CGMacros->Hall": {
+      "diabetes": {
+        "paper_reference": {
+          "CGM-JEPA": {
+            "pr": 50.6,
+            "roc": 69.6
+          },
+          "X-CGM-JEPA": {
+            "pr": 49.5,
+            "roc": 69.1
+          },
+          "GluFormer-tiny": {
+            "pr": 55.9,
+            "roc": 70.2
+          },
+          "GlucoFM": {
+            "pr": 63.3,
+            "roc": 78.2
+          }
+        },
+        "ours": {
+          "control6": {
+            "pr": 59.2,
+            "roc": 71.8
+          },
+          "stats8": {
+            "pr": 69.8,
+            "roc": 78.1
+          },
+          "gluformer_tiny": {
+            "pr": 60.1,
+            "roc": 70.7
+          },
+          "raw128": {
+            "pr": 58.2,
+            "roc": 71.8
+          },
+          "v3": {
+            "pr": 70.4,
+            "roc": 77.6
+          },
+          "a4_raw128": {
+            "pr": 53.6,
+            "roc": 67.4
+          },
+          "a4_v3": {
+            "pr": 65.9,
+            "roc": 76.1
+          }
+        }
+      },
+      "insulin_resistance": {
+        "paper_reference": {
+          "CGM-JEPA": {
+            "pr": 53.4,
+            "roc": 67.1
+          },
+          "X-CGM-JEPA": {
+            "pr": 53.6,
+            "roc": 67.2
+          },
+          "GluFormer-tiny": {
+            "pr": 50.0,
+            "roc": 65.1
+          },
+          "GlucoFM": {
+            "pr": 61.7,
+            "roc": 72.5
+          }
+        },
+        "ours": {
+          "control6": {
+            "pr": 59.8,
+            "roc": 70.1
+          },
+          "stats8": {
+            "pr": 67.1,
+            "roc": 76.5
+          },
+          "gluformer_tiny": {
+            "pr": 49.9,
+            "roc": 62.9
+          },
+          "raw128": {
+            "pr": 52.9,
+            "roc": 63.4
+          },
+          "v3": {
+            "pr": 67.4,
+            "roc": 76.7
+          },
+          "a4_raw128": {
+            "pr": 48.5,
+            "roc": 65.1
+          },
+          "a4_v3": {
+            "pr": 64.2,
+            "roc": 75.7
+          }
+        }
+      }
+    },
+    "Hall->CGMacros": {
+      "diabetes": {
+        "paper_reference": {
+          "CGM-JEPA": {
+            "pr": 87.5,
+            "roc": 78.1
+          },
+          "X-CGM-JEPA": {
+            "pr": 87.3,
+            "roc": 77.8
+          },
+          "GluFormer-tiny": {
+            "pr": 83.9,
+            "roc": 74.1
+          },
+          "GlucoFM": {
+            "pr": 88.8,
+            "roc": 81.3
+          }
+        },
+        "ours": {
+          "control6": {
+            "pr": 88.2,
+            "roc": 78.9
+          },
+          "stats8": {
+            "pr": 89.9,
+            "roc": 82.2
+          },
+          "gluformer_tiny": {
+            "pr": 84.7,
+            "roc": 75.8
+          },
+          "raw128": {
+            "pr": 80.9,
+            "roc": 71.4
+          },
+          "v3": {
+            "pr": 89.6,
+            "roc": 81.8
+          },
+          "a4_raw128": {
+            "pr": 83.2,
+            "roc": 72.8
+          },
+          "a4_v3": {
+            "pr": 88.5,
+            "roc": 80.4
+          }
+        }
+      },
+      "insulin_resistance": {
+        "paper_reference": {
+          "CGM-JEPA": {
+            "pr": 89.1,
+            "roc": 77.0
+          },
+          "X-CGM-JEPA": {
+            "pr": 89.2,
+            "roc": 77.1
+          },
+          "GluFormer-tiny": {
+            "pr": 84.8,
+            "roc": 71.0
+          },
+          "GlucoFM": {
+            "pr": 90.0,
+            "roc": 78.8
+          }
+        },
+        "ours": {
+          "control6": {
+            "pr": 89.6,
+            "roc": 77.6
+          },
+          "stats8": {
+            "pr": 91.4,
+            "roc": 82.2
+          },
+          "gluformer_tiny": {
+            "pr": 81.3,
+            "roc": 69.2
+          },
+          "raw128": {
+            "pr": 80.6,
+            "roc": 65.7
+          },
+          "v3": {
+            "pr": 91.4,
+            "roc": 82.5
+          },
+          "a4_raw128": {
+            "pr": 81.3,
+            "roc": 66.8
+          },
+          "a4_v3": {
+            "pr": 91.0,
+            "roc": 81.6
+          }
+        }
+      }
+    }
+  },
+  "pillar_b_table13_multiday": [
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 45,
+      "mode": "v3_mean",
+      "k_max": 7,
+      "scores_by_K": {
+        "K1": 93.5,
+        "K3": 92.9,
+        "K5": 93.5,
+        "K7": 94.4
+      },
+      "delta_Kmax_minus_K1": 0.9
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 45,
+      "mode": "v3_mean_max",
+      "k_max": 7,
+      "scores_by_K": {
+        "K1": 93.4,
+        "K3": 93.3,
+        "K5": 93.5,
+        "K7": 93.8
+      },
+      "delta_Kmax_minus_K1": 0.4
+    },
+    {
+      "cohort": "cgmacros",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 45,
+      "mode": "raw128_mean_max",
+      "k_max": 7,
+      "scores_by_K": {
+        "K1": 93.2,
+        "K3": 94.6,
+        "K5": 95.6,
+        "K7": 95.9
+      },
+      "delta_Kmax_minus_K1": 2.7
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 47,
+      "mode": "v3_mean",
+      "k_max": 7,
+      "scores_by_K": {
+        "K1": 62.8,
+        "K3": 62.4,
+        "K5": 61.7,
+        "K7": 59.0
+      },
+      "delta_Kmax_minus_K1": -3.8
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 47,
+      "mode": "v3_mean_max",
+      "k_max": 7,
+      "scores_by_K": {
+        "K1": 62.6,
+        "K3": 60.3,
+        "K5": 59.0,
+        "K7": 54.4
+      },
+      "delta_Kmax_minus_K1": -8.2
+    },
+    {
+      "cohort": "shanghai_t2dm",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 47,
+      "mode": "raw128_mean_max",
+      "k_max": 7,
+      "scores_by_K": {
+        "K1": 63.3,
+        "K3": 62.5,
+        "K5": 63.7,
+        "K7": 67.1
+      },
+      "delta_Kmax_minus_K1": 3.8
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 44,
+      "mode": "v3_mean",
+      "k_max": 4,
+      "scores_by_K": {
+        "K1": 62.8,
+        "K2": 65.7,
+        "K3": 69.5,
+        "K4": 71.0
+      },
+      "delta_Kmax_minus_K1": 8.2
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 44,
+      "mode": "v3_mean_max",
+      "k_max": 4,
+      "scores_by_K": {
+        "K1": 62.9,
+        "K2": 65.2,
+        "K3": 68.5,
+        "K4": 69.2
+      },
+      "delta_Kmax_minus_K1": 6.3
+    },
+    {
+      "cohort": "hall",
+      "task": "insulin_resistance",
+      "n_eligible_subjects": 44,
+      "mode": "raw128_mean_max",
+      "k_max": 4,
+      "scores_by_K": {
+        "K1": 61.0,
+        "K2": 59.7,
+        "K3": 60.4,
+        "K4": 63.2
+      },
+      "delta_Kmax_minus_K1": 2.2
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "n_eligible_subjects": 44,
+      "mode": "v3_mean",
+      "k_max": 4,
+      "scores_by_K": {
+        "K1": 72.4,
+        "K2": 76.8,
+        "K3": 78.2,
+        "K4": 82.3
+      },
+      "delta_Kmax_minus_K1": 9.9
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "n_eligible_subjects": 44,
+      "mode": "v3_mean_max",
+      "k_max": 4,
+      "scores_by_K": {
+        "K1": 73.0,
+        "K2": 75.4,
+        "K3": 76.4,
+        "K4": 81.6
+      },
+      "delta_Kmax_minus_K1": 8.6
+    },
+    {
+      "cohort": "hall",
+      "task": "diabetes",
+      "n_eligible_subjects": 44,
+      "mode": "raw128_mean_max",
+      "k_max": 4,
+      "scores_by_K": {
+        "K1": 65.7,
+        "K2": 74.6,
+        "K3": 73.3,
+        "K4": 72.5
+      },
+      "delta_Kmax_minus_K1": 6.8
+    }
+  ],
+  "pillar_c_table4_11_ppgr": {
+    "by_sensor": {
+      "Dexcom": {
+        "stage1_frozen_rep": {
+          "trajectory_mae": 25.55,
+          "pos_iauc_mae": 35.82,
+          "peak_rise_mae": 32.63,
+          "peak_time_mae": 29.27
+        },
+        "stage2_plus_1h_cgm": {
+          "trajectory_mae": 24.09,
+          "pos_iauc_mae": 33.56,
+          "peak_rise_mae": 30.88,
+          "peak_time_mae": 27.54
+        },
+        "stage3_plus_nutrition": {
+          "trajectory_mae": 22.51,
+          "pos_iauc_mae": 30.43,
+          "peak_rise_mae": 28.4,
+          "peak_time_mae": 28.1
+        },
+        "stage4_plus_fpg": {
+          "trajectory_mae": 22.38,
+          "pos_iauc_mae": 30.16,
+          "peak_rise_mae": 28.14,
+          "peak_time_mae": 27.85
+        },
+        "stage5_complete": {
+          "trajectory_mae": 22.44,
+          "pos_iauc_mae": 30.31,
+          "peak_rise_mae": 28.12,
+          "peak_time_mae": 28.67
+        },
+        "stage6_complete_plus_short_forecaster": {
+          "trajectory_mae": 22.51,
+          "pos_iauc_mae": 30.7,
+          "peak_rise_mae": 28.19,
+          "peak_time_mae": 28.85
+        }
+      },
+      "Libre": {
+        "stage1_frozen_rep": {
+          "trajectory_mae": 23.39,
+          "pos_iauc_mae": 31.36,
+          "peak_rise_mae": 27.06,
+          "peak_time_mae": 29.82
+        },
+        "stage2_plus_1h_cgm": {
+          "trajectory_mae": 20.64,
+          "pos_iauc_mae": 27.78,
+          "peak_rise_mae": 24.14,
+          "peak_time_mae": 28.19
+        },
+        "stage3_plus_nutrition": {
+          "trajectory_mae": 19.55,
+          "pos_iauc_mae": 25.43,
+          "peak_rise_mae": 22.6,
+          "peak_time_mae": 28.16
+        },
+        "stage4_plus_fpg": {
+          "trajectory_mae": 19.43,
+          "pos_iauc_mae": 25.11,
+          "peak_rise_mae": 22.41,
+          "peak_time_mae": 28.84
+        },
+        "stage5_complete": {
+          "trajectory_mae": 19.56,
+          "pos_iauc_mae": 25.39,
+          "peak_rise_mae": 22.48,
+          "peak_time_mae": 29.71
+        },
+        "stage6_complete_plus_short_forecaster": {
+          "trajectory_mae": 19.34,
+          "pos_iauc_mae": 25.5,
+          "peak_rise_mae": 22.24,
+          "peak_time_mae": 29.66
+        }
+      }
+    },
+    "two_sensor_mean": {
+      "stage1_frozen_rep": {
+        "trajectory_mae": 24.47,
+        "pos_iauc_mae": 33.59,
+        "peak_rise_mae": 29.84,
+        "peak_time_mae": 29.55
+      },
+      "stage2_plus_1h_cgm": {
+        "trajectory_mae": 22.37,
+        "pos_iauc_mae": 30.67,
+        "peak_rise_mae": 27.51,
+        "peak_time_mae": 27.87
+      },
+      "stage3_plus_nutrition": {
+        "trajectory_mae": 21.03,
+        "pos_iauc_mae": 27.93,
+        "peak_rise_mae": 25.5,
+        "peak_time_mae": 28.13
+      },
+      "stage4_plus_fpg": {
+        "trajectory_mae": 20.91,
+        "pos_iauc_mae": 27.63,
+        "peak_rise_mae": 25.27,
+        "peak_time_mae": 28.34
+      },
+      "stage5_complete": {
+        "trajectory_mae": 21.0,
+        "pos_iauc_mae": 27.85,
+        "peak_rise_mae": 25.3,
+        "peak_time_mae": 29.19
+      },
+      "stage6_complete_plus_short_forecaster": {
+        "trajectory_mae": 20.93,
+        "pos_iauc_mae": 28.1,
+        "peak_rise_mae": 25.21,
+        "peak_time_mae": 29.26
+      }
+    },
+    "paper_table4_ref": {
+      "stage1_frozen_rep": {
+        "GluFormer-tiny": [
+          26.88,
+          37.2,
+          32.12,
+          32.13
+        ],
+        "CGM-JEPA": [
+          26.5,
+          36.89,
+          31.36,
+          32.27
+        ],
+        "GlucoFM": [
+          26.58,
+          37.08,
+          32.62,
+          31.27
+        ]
+      },
+      "stage2_plus_1h_cgm": {
+        "GluFormer-tiny": [
+          25.61,
+          35.34,
+          30.75,
+          31.06
+        ],
+        "CGM-JEPA": [
+          24.82,
+          33.73,
+          29.15,
+          32.66
+        ],
+        "GlucoFM": [
+          24.52,
+          34.01,
+          30.28,
+          30.14
+        ]
+      },
+      "stage3_plus_nutrition": {
+        "GluFormer-tiny": [
+          24.45,
+          33.13,
+          28.66,
+          31.86
+        ],
+        "CGM-JEPA": [
+          23.42,
+          31.11,
+          27.04,
+          32.01
+        ],
+        "GlucoFM": [
+          22.87,
+          30.76,
+          27.14,
+          30.55
+        ]
+      },
+      "stage4_plus_fpg": {
+        "GluFormer-tiny": [
+          24.14,
+          32.64,
+          28.3,
+          31.86
+        ],
+        "CGM-JEPA": [
+          22.8,
+          30.36,
+          26.4,
+          31.07
+        ],
+        "GlucoFM": [
+          22.35,
+          29.87,
+          26.47,
+          30.12
+        ]
+      },
+      "stage5_complete": {
+        "GluFormer-tiny": [
+          24.23,
+          32.56,
+          28.1,
+          31.81
+        ],
+        "CGM-JEPA": [
+          22.9,
+          30.24,
+          25.97,
+          31.38
+        ],
+        "GlucoFM": [
+          21.88,
+          28.5,
+          25.4,
+          30.31
+        ]
+      }
+    }
+  }
+}

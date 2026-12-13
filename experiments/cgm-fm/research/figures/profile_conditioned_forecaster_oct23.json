@@ -1,0 +1,148 @@
+{
+  "results": [
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 30,
+      "n_windows": 9397,
+      "rmse_persistence": 21.05,
+      "rmse_unconditioned_zeroshot": 19.17,
+      "rmse_profile_conditioned_zeroshot_mean3seeds": 19.45,
+      "rmse_profile_conditioned_zeroshot_sd3seeds": 0.13,
+      "rmse_profile_conditioned_zeroshot_ensemble": 19.32,
+      "rmse_profile_conditioned_calibrated": 18.59,
+      "mae_profile_conditioned_calibrated": 12.42,
+      "swing_rmse_persistence": 27.61,
+      "swing_rmse_unconditioned_zeroshot": 24.53,
+      "swing_rmse_profile_zeroshot_ensemble": 24.99,
+      "swing_rmse_profile_calibrated": 23.65,
+      "clarke_zone_a_zeroshot_vs_cal": [
+        88.51,
+        89.56
+      ],
+      "clarke_zone_ab_zeroshot_vs_cal": [
+        99.52,
+        99.54
+      ]
+    },
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 60,
+      "n_windows": 9397,
+      "rmse_persistence": 31.34,
+      "rmse_unconditioned_zeroshot": 28.97,
+      "rmse_profile_conditioned_zeroshot_mean3seeds": 27.98,
+      "rmse_profile_conditioned_zeroshot_sd3seeds": 0.22,
+      "rmse_profile_conditioned_zeroshot_ensemble": 27.74,
+      "rmse_profile_conditioned_calibrated": 26.75,
+      "mae_profile_conditioned_calibrated": 18.02,
+      "swing_rmse_persistence": 38.2,
+      "swing_rmse_unconditioned_zeroshot": 33.82,
+      "swing_rmse_profile_zeroshot_ensemble": 32.52,
+      "swing_rmse_profile_calibrated": 31.36,
+      "clarke_zone_a_zeroshot_vs_cal": [
+        78.75,
+        79.03
+      ],
+      "clarke_zone_ab_zeroshot_vs_cal": [
+        98.54,
+        98.74
+      ]
+    },
+    {
+      "cohort": "cgmacros",
+      "horizon_min": 120,
+      "n_windows": 9397,
+      "rmse_persistence": 42.35,
+      "rmse_unconditioned_zeroshot": 36.82,
+      "rmse_profile_conditioned_zeroshot_mean3seeds": 34.27,
+      "rmse_profile_conditioned_zeroshot_sd3seeds": 0.38,
+      "rmse_profile_conditioned_zeroshot_ensemble": 34.03,
+      "rmse_profile_conditioned_calibrated": 32.51,
+      "mae_profile_conditioned_calibrated": 22.78,
+      "swing_rmse_persistence": 51.12,
+      "swing_rmse_unconditioned_zeroshot": 39.85,
+      "swing_rmse_profile_zeroshot_ensemble": 36.65,
+      "swing_rmse_profile_calibrated": 35.83,
+      "clarke_zone_a_zeroshot_vs_cal": [
+        70.7,
+        69.69
+      ],
+      "clarke_zone_ab_zeroshot_vs_cal": [
+        97.42,
+        98.05
+      ]
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 30,
+      "n_windows": 6171,
+      "rmse_persistence": 14.19,
+      "rmse_unconditioned_zeroshot": 15.02,
+      "rmse_profile_conditioned_zeroshot_mean3seeds": 13.44,
+      "rmse_profile_conditioned_zeroshot_sd3seeds": 0.14,
+      "rmse_profile_conditioned_zeroshot_ensemble": 13.35,
+      "rmse_profile_conditioned_calibrated": 12.82,
+      "mae_profile_conditioned_calibrated": 8.74,
+      "swing_rmse_persistence": 19.73,
+      "swing_rmse_unconditioned_zeroshot": 20.03,
+      "swing_rmse_profile_zeroshot_ensemble": 18.71,
+      "swing_rmse_profile_calibrated": 17.3,
+      "clarke_zone_a_zeroshot_vs_cal": [
+        89.77,
+        90.71
+      ],
+      "clarke_zone_ab_zeroshot_vs_cal": [
+        99.34,
+        99.35
+      ]
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 60,
+      "n_windows": 6171,
+      "rmse_persistence": 20.08,
+      "rmse_unconditioned_zeroshot": 22.88,
+      "rmse_profile_conditioned_zeroshot_mean3seeds": 18.14,
+      "rmse_profile_conditioned_zeroshot_sd3seeds": 0.34,
+      "rmse_profile_conditioned_zeroshot_ensemble": 18.01,
+      "rmse_profile_conditioned_calibrated": 17.31,
+      "mae_profile_conditioned_calibrated": 11.91,
+      "swing_rmse_persistence": 26.59,
+      "swing_rmse_unconditioned_zeroshot": 29.45,
+      "swing_rmse_profile_zeroshot_ensemble": 23.01,
+      "swing_rmse_profile_calibrated": 21.48,
+      "clarke_zone_a_zeroshot_vs_cal": [
+        79.95,
+        82.64
+      ],
+      "clarke_zone_ab_zeroshot_vs_cal": [
+        98.2,
+        98.4
+      ]
+    },
+    {
+      "cohort": "hall",
+      "horizon_min": 120,
+      "n_windows": 6171,
+      "rmse_persistence": 25.01,
+      "rmse_unconditioned_zeroshot": 28.62,
+      "rmse_profile_conditioned_zeroshot_mean3seeds": 20.57,
+      "rmse_profile_conditioned_zeroshot_sd3seeds": 0.25,
+      "rmse_profile_conditioned_zeroshot_ensemble": 20.44,
+      "rmse_profile_conditioned_calibrated": 19.88,
+      "mae_profile_conditioned_calibrated": 14.11,
+      "swing_rmse_persistence": 32.7,
+      "swing_rmse_unconditioned_zeroshot": 34.01,
+      "swing_rmse_profile_zeroshot_ensemble": 22.62,
+      "swing_rmse_profile_calibrated": 22.0,
+      "clarke_zone_a_zeroshot_vs_cal": [
+        72.31,
+        76.29
+      ],
+      "clarke_zone_ab_zeroshot_vs_cal": [
+        96.86,
+        97.5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2025 @@
+{
+  "elapsed_sec": 117.46,
+  "step1_audit": {
+    "rankme_eval_144": {
+      "s42": {
+        "centered": {
+          "rankme": 4.8587,
+          "top1_var": 0.9545,
+          "top2_var": 0.9897,
+          "top4_var": 0.9983,
+          "top8_var": 0.9995,
+          "top16_var": 0.9998,
+          "singular_values_top10": [
+            18.0989,
+            3.4775,
+            1.4714,
+            0.8841,
+            0.4627,
+            0.3126,
+            0.2452,
+            0.1831,
+            0.1682,
+            0.1534
+          ]
+        },
+        "uncentered": {
+          "rankme": 2.7401,
+          "top1_var": 0.9402,
+          "top2_var": 0.9977,
+          "top4_var": 0.9998,
+          "top8_var": 1.0,
+          "top16_var": 1.0,
+          "singular_values_top10": [
+            72.9741,
+            18.0373,
+            3.1527,
+            1.4077,
+            0.8822,
+            0.4612,
+            0.3075,
+            0.2237,
+            0.1824,
+            0.1629
+          ]
+        },
+        "by_cohort_centered": {
+          "cgmacros": {
+            "rankme": 3.8957,
+            "top1_var": 0.9612,
+            "top2_var": 0.991,
+            "top4_var": 0.9985,
+            "top8_var": 0.9995,
+            "top16_var": 0.9999,
+            "singular_values_top10": [
+              8.4503,
+              1.4889,
+              0.6889,
+              0.286,
+              0.1794,
+              0.1377,
+              0.1265,
+              0.104,
+              0.0882,
+              0.0791
+            ]
+          },
+          "shanghai_split": {
+            "rankme": 4.1222,
+            "top1_var": 0.9478,
+            "top2_var": 0.9903,
+            "top4_var": 0.9981,
+            "top8_var": 0.9995,
+            "top16_var": 0.9999,
+            "singular_values_top10": [
+              9.8664,
+              2.0889,
+              0.7213,
+              0.529,
+              0.2789,
+              0.2046,
+              0.1303,
+              0.1125,
+              0.0956,
+              0.0865
+            ]
+          },
+          "hall": {
+            "rankme": 5.0262,
+            "top1_var": 0.9546,
+            "top2_var": 0.9897,
+            "top4_var": 0.9976,
+            "top8_var": 0.999,
+            "top16_var": 0.9997,
+            "singular_values_top10": [
+              5.2702,
+              1.0113,
+              0.4181,
+              0.2314,
+              0.1271,
+              0.1094,
+              0.0859,
+              0.0816,
+              0.0711,
+              0.0644
+            ]
+          }
+        }
+      },
+      "s0": {
+        "centered": {
+          "rankme": 4.8903,
+          "top1_var": 0.9412,
+          "top2_var": 0.9885,
+          "top4_var": 0.9983,
+          "top8_var": 0.9995,
+          "top16_var": 0.9999,
+          "singular_values_top10": [
+            19.0878,
+            4.2812,
+            1.768,
+            0.7978,
+            0.4967,
+            0.3341,
+            0.2939,
+            0.2341,
+            0.1925,
+            0.1433
+          ]
+        },
+        "uncentered": {
+          "rankme": 3.0422,
+          "top1_var": 0.9161,
+          "top2_var": 0.9956,
+          "top4_var": 0.9997,
+          "top8_var": 1.0,
+          "top16_var": 1.0,
+          "singular_values_top10": [
+            64.7227,
+            19.0605,
+            3.9907,
+            1.758,
+            0.7781,
+            0.4834,
+            0.3279,
+            0.2873,
+            0.2199,
+            0.1911
+          ]
+        },
+        "by_cohort_centered": {
+          "cgmacros": {
+            "rankme": 3.9439,
+            "top1_var": 0.9471,
+            "top2_var": 0.989,
+            "top4_var": 0.9984,
+            "top8_var": 0.9996,
+            "top16_var": 0.9999,
+            "singular_values_top10": [
+              9.0597,
+              1.9058,
+              0.8547,
+              0.2918,
+              0.224,
+              0.1576,
+              0.1304,
+              0.1189,
+              0.0794,
+              0.0771
+            ]
+          },
+          "shanghai_split": {
+            "rankme": 4.2252,
+            "top1_var": 0.9448,
+            "top2_var": 0.9906,
+            "top4_var": 0.9971,
+            "top8_var": 0.9995,
+            "top16_var": 0.9999,
+            "singular_values_top10": [
+              10.413,
+              2.2934,
+              0.6791,
+              0.5339,
+              0.4053,
+              0.258,
+              0.1786,
+              0.1257,
+              0.1097,
+              0.0889
+            ]
+          },
+          "hall": {
+            "rankme": 4.6944,
+            "top1_var": 0.9544,
+            "top2_var": 0.9911,
+            "top4_var": 0.998,
+            "top8_var": 0.9992,
+            "top16_var": 0.9998,
+            "singular_values_top10": [
+              5.69,
+              1.1161,
+              0.449,
+              0.1837,
+              0.1191,
+              0.1058,
+              0.0956,
+              0.0837,
+              0.0658,
+              0.059
+            ]
+          }
+        }
+      },
+      "s1": {
+        "centered": {
+          "rankme": 5.2092,
+          "top1_var": 0.9344,
+          "top2_var": 0.9728,
+          "top4_var": 0.9981,
+          "top8_var": 0.9996,
+          "top16_var": 0.9998,
+          "singular_values_top10": [
+            18.9883,
+            3.847,
+            2.9537,
+            1.0171,
+            0.602,
+            0.3287,
+            0.2472,
+            0.22,
+            0.1603,
+            0.1436
+          ]
+        },
+        "uncentered": {
+          "rankme": 2.9244,
+          "top1_var": 0.9356,
+          "top2_var": 0.9961,
+          "top4_var": 0.9997,
+          "top8_var": 1.0,
+          "top16_var": 1.0,
+          "singular_values_top10": [
+            74.4206,
+            18.917,
+            3.8415,
+            2.6022,
+            1.004,
+            0.6015,
+            0.2883,
+            0.2289,
+            0.2164,
+            0.1601
+          ]
+        },
+        "by_cohort_centered": {
+          "cgmacros": {
+            "rankme": 4.1664,
+            "top1_var": 0.9354,
+            "top2_var": 0.9774,
+            "top4_var": 0.9985,
+            "top8_var": 0.9996,
+            "top16_var": 0.9999,
+            "singular_values_top10": [
+              8.9296,
+              1.8915,
+              1.2907,
+              0.3656,
+              0.2154,
+              0.1492,
+              0.1235,
+              0.0982,
+              0.0937,
+              0.071
+            ]
+          },
+          "shanghai_split": {
+            "rankme": 4.5341,
+            "top1_var": 0.9416,
+            "top2_var": 0.9703,
+            "top4_var": 0.9971,
+            "top8_var": 0.9995,
+            "top16_var": 0.9999,
+            "singular_values_top10": [
+              10.2103,
+              1.7814,
+              1.5863,
+              0.6726,
+              0.4357,
+              0.195,
+              0.1577,
+              0.1298,
+              0.0959,
+              0.0774
+            ]
+          },
+          "hall": {
+            "rankme": 4.9672,
+            "top1_var": 0.8263,
+            "top2_var": 0.9929,
+            "top4_var": 0.9978,
+            "top8_var": 0.9992,
+            "top16_var": 0.9998,
+            "singular_values_top10": [
+              5.3213,
+              2.3894,
+              0.3683,
+              0.1757,
+              0.1629,
+              0.1149,
+              0.0778,
+              0.0685,
+              0.0645,
+              0.0544
+            ]
+          }
+        }
+      }
+    },
+    "rankme_pretrain_266": {
+      "s42": {
+        "rankme": 5.2641,
+        "top1_var": 0.9579,
+        "top2_var": 0.9923,
+        "top4_var": 0.9979,
+        "top8_var": 0.9991,
+        "top16_var": 0.9998,
+        "singular_values_top10": [
+          21.1022,
+          4.0019,
+          1.2622,
+          0.9946,
+          0.4595,
+          0.3925,
+          0.3477,
+          0.3094,
+          0.2572,
+          0.2528
+        ]
+      },
+      "s0": {
+        "rankme": 5.1323,
+        "top1_var": 0.9541,
+        "top2_var": 0.9931,
+        "top4_var": 0.9977,
+        "top8_var": 0.9992,
+        "top16_var": 0.9998,
+        "singular_values_top10": [
+          22.1283,
+          4.4775,
+          1.2964,
+          0.8076,
+          0.5593,
+          0.4516,
+          0.3804,
+          0.3423,
+          0.2875,
+          0.2612
+        ]
+      },
+      "s1": {
+        "rankme": 5.4832,
+        "top1_var": 0.9586,
+        "top2_var": 0.9792,
+        "top4_var": 0.9977,
+        "top8_var": 0.9992,
+        "top16_var": 0.9998,
+        "singular_values_top10": [
+          21.3386,
+          3.1265,
+          2.817,
+          0.9137,
+          0.5757,
+          0.3902,
+          0.3787,
+          0.289,
+          0.2547,
+          0.2336
+        ]
+      }
+    },
+    "collinearity_U4_vs_S8": {
+      "s42": {
+        "canonical_r": [
+          0.9505,
+          0.8882,
+          0.7835,
+          0.2962
+        ],
+        "canonical_r2": [
+          0.9035,
+          0.7889,
+          0.6139,
+          0.0877
+        ],
+        "ols_multiple_r2_hadamard_dirs_from_S8": [
+          0.6244,
+          0.8744,
+          0.5877,
+          0.852
+        ],
+        "ols_multiple_r2_raw_pcs_from_S8": [
+          0.8945,
+          0.7787,
+          0.297,
+          0.5947
+        ],
+        "max_pairwise_r2_hadamard_dir_vs_stat": [
+          {
+            "dir": "Dir_1",
+            "max_r2": 0.189,
+            "best_stat": "pct_gt180",
+            "r": 0.4347
+          },
+          {
+            "dir": "Dir_2",
+            "max_r2": 0.581,
+            "best_stat": "mean",
+            "r": 0.7622
+          },
+          {
+            "dir": "Dir_3",
+            "max_r2": 0.4248,
+            "best_stat": "std",
+            "r": 0.6517
+          },
+          {
+            "dir": "Dir_4",
+            "max_r2": 0.6569,
+            "best_stat": "mean",
+            "r": 0.8105
+          }
+        ],
+        "max_pairwise_r2_raw_pc_vs_stat": [
+          {
+            "pc": "PC1",
+            "max_r2": 0.708,
+            "best_stat": "mean",
+            "r": 0.8414
+          },
+          {
+            "pc": "PC2",
+            "max_r2": 0.4598,
+            "best_stat": "pct_lt70",
+            "r": 0.6781
+          },
+          {
+            "pc": "PC3",
+            "max_r2": 0.1301,
+            "best_stat": "pct_gt180",
+            "r": -0.3606
+          },
+          {
+            "pc": "PC4",
+            "max_r2": 0.2013,
+            "best_stat": "noc_mean",
+            "r": -0.4487
+          }
+        ]
+      },
+      "s0": {
+        "canonical_r": [
+          0.9519,
+          0.895,
+          0.7781,
+          0.3046
+        ],
+        "canonical_r2": [
+          0.9061,
+          0.801,
+          0.6054,
+          0.0928
+        ],
+        "ols_multiple_r2_hadamard_dirs_from_S8": [
+          0.7662,
+          0.6619,
+          0.8713,
+          0.7069
+        ],
+        "ols_multiple_r2_raw_pcs_from_S8": [
+          0.8957,
+          0.8325,
+          0.2624,
+          0.735
+        ],
+        "max_pairwise_r2_hadamard_dir_vs_stat": [
+          {
+            "dir": "Dir_1",
+            "max_r2": 0.5741,
+            "best_stat": "mean",
+            "r": 0.7577
+          },
+          {
+            "dir": "Dir_2",
+            "max_r2": 0.2566,
+            "best_stat": "pct_gt180",
+            "r": 0.5066
+          },
+          {
+            "dir": "Dir_3",
+            "max_r2": 0.6122,
+            "best_stat": "mean",
+            "r": 0.7825
+          },
+          {
+            "dir": "Dir_4",
+            "max_r2": 0.4949,
+            "best_stat": "pct_gt180",
+            "r": 0.7035
+          }
+        ],
+        "max_pairwise_r2_raw_pc_vs_stat": [
+          {
+            "pc": "PC1",
+            "max_r2": 0.7162,
+            "best_stat": "mean",
+            "r": 0.8463
+          },
+          {
+            "pc": "PC2",
+            "max_r2": 0.4486,
+            "best_stat": "pct_lt70",
+            "r": -0.6698
+          },
+          {
+            "pc": "PC3",
+            "max_r2": 0.1151,
+            "best_stat": "std",
+            "r": -0.3392
+          },
+          {
+            "pc": "PC4",
+            "max_r2": 0.2327,
+            "best_stat": "pct_gt180",
+            "r": 0.4823
+          }
+        ]
+      },
+      "s1": {
+        "canonical_r": [
+          0.951,
+          0.8901,
+          0.73,
+          0.3095
+        ],
+        "canonical_r2": [
+          0.9044,
+          0.7923,
+          0.5329,
+          0.0958
+        ],
+        "ols_multiple_r2_hadamard_dirs_from_S8": [
+          0.8243,
+          0.8064,
+          0.6525,
+          0.6152
+        ],
+        "ols_multiple_r2_raw_pcs_from_S8": [
+          0.8978,
+          0.1305,
+          0.8315,
+          0.6102
+        ],
+        "max_pairwise_r2_hadamard_dir_vs_stat": [
+          {
+            "dir": "Dir_1",
+            "max_r2": 0.705,
+            "best_stat": "mean",
+            "r": 0.8396
+          },
+          {
+            "dir": "Dir_2",
+            "max_r2": 0.5119,
+            "best_stat": "mean",
+            "r": 0.7155
+          },
+          {
+            "dir": "Dir_3",
+            "max_r2": 0.4586,
+            "best_stat": "std",
+            "r": 0.6772
+          },
+          {
+            "dir": "Dir_4",
+            "max_r2": 0.2932,
+            "best_stat": "pct_gt180",
+            "r": 0.5415
+          }
+        ],
+        "max_pairwise_r2_raw_pc_vs_stat": [
+          {
+            "pc": "PC1",
+            "max_r2": 0.7197,
+            "best_stat": "mean",
+            "r": 0.8484
+          },
+          {
+            "pc": "PC2",
+            "max_r2": 0.0663,
+            "best_stat": "max_dg_dt",
+            "r": 0.2576
+          },
+          {
+            "pc": "PC3",
+            "max_r2": 0.4142,
+            "best_stat": "pct_lt70",
+            "r": -0.6436
+          },
+          {
+            "pc": "PC4",
+            "max_r2": 0.0833,
+            "best_stat": "pct_lt70",
+            "r": 0.2886
+          }
+        ]
+      }
+    }
+  },
+  "step1_losing_tasks": {
+    "cgmacros/diabetes": {
+      "n": 45,
+      "n_pos": 14,
+      "control_6stat": 0.8395,
+      "stats8_only": 0.8261,
+      "raw_PC1_1D_only": 0.8444,
+      "v3_12D": 0.8047,
+      "leave_one_stat_out_delta_from_stats8": {
+        "drop_mean": -0.005,
+        "drop_std": 0.0093,
+        "drop_pct_lt70": -0.0001,
+        "drop_pct_gt180": 0.0,
+        "drop_max_dg_dt": 0.0093,
+        "drop_noc_mean": 0.0124,
+        "drop_acf_30m": -0.0065,
+        "drop_acf_int_3h": 0.0143
+      },
+      "stats8_plus_single_raw_PC": {
+        "PC1": 0.8207,
+        "PC2": 0.7924,
+        "PC3": 0.7985,
+        "PC4": 0.8079
+      },
+      "stats8_plus_single_hadamard_Dir": {
+        "Dir1": 0.8163,
+        "Dir2": 0.8094,
+        "Dir3": 0.8181,
+        "Dir4": 0.8217
+      }
+    },
+    "shanghai_split/hyperlipidemia": {
+      "n": 37,
+      "n_pos": 17,
+      "control_6stat": 0.7636,
+      "stats8_only": 0.7261,
+      "raw_PC1_1D_only": 0.7376,
+      "v3_12D": 0.7451,
+      "leave_one_stat_out_delta_from_stats8": {
+        "drop_mean": 0.0068,
+        "drop_std": -0.0052,
+        "drop_pct_lt70": 0.0044,
+        "drop_pct_gt180": -0.0095,
+        "drop_max_dg_dt": 0.0099,
+        "drop_noc_mean": 0.0126,
+        "drop_acf_30m": -0.0214,
+        "drop_acf_int_3h": 0.0042
+      },
+      "stats8_plus_single_raw_PC": {
+        "PC1": 0.7247,
+        "PC2": 0.7276,
+        "PC3": 0.7394,
+        "PC4": 0.7256
+      },
+      "stats8_plus_single_hadamard_Dir": {
+        "Dir1": 0.734,
+        "Dir2": 0.7223,
+        "Dir3": 0.7327,
+        "Dir4": 0.7337
+      }
+    }
+  },
+  "exp_a_readout_orthogonalization": {
+    "summary_12task": {
+      "control_6stat": 0.6677,
+      "stats8": 0.7148,
+      "raw128": 0.7096,
+      "v3": 0.7352,
+      "v4_ortho_g0.25": 0.719,
+      "v4_ortho_g0.40": 0.7182,
+      "v4_ortho_g0.50": 0.7167,
+      "v4_ortho_g0.75": 0.71,
+      "v4_ortho_g1.00": 0.7054,
+      "v4_shrink_g0.25": 0.7196,
+      "v4_shrink_g0.40": 0.7232,
+      "v4_shrink_g0.50": 0.7269,
+      "v4_shrink_g0.75": 0.7329,
+      "elastic_l1_0.2": 0.7348,
+      "elastic_l1_0.5": 0.7294,
+      "elastic_l1_0.8": 0.722,
+      "fold_local_pca_v3": 0.7314
+    },
+    "summary_11task_no_sh_ob": {
+      "control_6stat": 0.7097,
+      "stats8": 0.7461,
+      "raw128": 0.722,
+      "v3": 0.7541,
+      "v4_ortho_g0.25": 0.7528,
+      "v4_ortho_g0.40": 0.7506,
+      "v4_ortho_g0.50": 0.7481,
+      "v4_ortho_g0.75": 0.7414,
+      "v4_ortho_g1.00": 0.7364,
+      "v4_shrink_g0.25": 0.7504,
+      "v4_shrink_g0.40": 0.7524,
+      "v4_shrink_g0.50": 0.7544,
+      "v4_shrink_g0.75": 0.7551,
+      "elastic_l1_0.2": 0.755,
+      "elastic_l1_0.5": 0.7522,
+      "elastic_l1_0.8": 0.7463,
+      "fold_local_pca_v3": 0.7515
+    },
+    "wins_vs_control": {
+      "control_6stat": 0,
+      "stats8": 9,
+      "raw128": 8,
+      "v3": 10,
+      "v4_ortho_g0.25": 10,
+      "v4_ortho_g0.40": 10,
+      "v4_ortho_g0.50": 10,
+      "v4_ortho_g0.75": 7,
+      "v4_ortho_g1.00": 7,
+      "v4_shrink_g0.25": 9,
+      "v4_shrink_g0.40": 9,
+      "v4_shrink_g0.50": 9,
+      "v4_shrink_g0.75": 9,
+      "elastic_l1_0.2": 9,
+      "elastic_l1_0.5": 9,
+      "elastic_l1_0.8": 9,
+      "fold_local_pca_v3": 9
+    },
+    "per_task": [
+      {
+        "cohort": "cgmacros",
+        "task": "diabetes",
+        "n": 45,
+        "n_pos": 14,
+        "control_6stat": 0.8395,
+        "stats8": 0.8261,
+        "raw128": 0.8075,
+        "v3": 0.8046,
+        "v4_ortho_g0.25": 0.8068,
+        "v4_ortho_g0.40": 0.7902,
+        "v4_ortho_g0.50": 0.7811,
+        "v4_ortho_g0.75": 0.7675,
+        "v4_ortho_g1.00": 0.7602,
+        "v4_shrink_g0.25": 0.8204,
+        "v4_shrink_g0.40": 0.8183,
+        "v4_shrink_g0.50": 0.8161,
+        "v4_shrink_g0.75": 0.8058,
+        "elastic_l1_0.2": 0.8141,
+        "elastic_l1_0.5": 0.8112,
+        "elastic_l1_0.8": 0.8075,
+        "fold_local_pca_v3": 0.7667
+      },
+      {
+        "cohort": "cgmacros",
+        "task": "insulin_resistance",
+        "n": 45,
+        "n_pos": 32,
+        "control_6stat": 0.9316,
+        "stats8": 0.9633,
+        "raw128": 0.9431,
+        "v3": 0.964,
+        "v4_ortho_g0.25": 0.9624,
+        "v4_ortho_g0.40": 0.9612,
+        "v4_ortho_g0.50": 0.9608,
+        "v4_ortho_g0.75": 0.9587,
+        "v4_ortho_g1.00": 0.9563,
+        "v4_shrink_g0.25": 0.9635,
+        "v4_shrink_g0.40": 0.9632,
+        "v4_shrink_g0.50": 0.9636,
+        "v4_shrink_g0.75": 0.9639,
+        "elastic_l1_0.2": 0.9642,
+        "elastic_l1_0.5": 0.9654,
+        "elastic_l1_0.8": 0.964,
+        "fold_local_pca_v3": 0.9601
+      },
+      {
+        "cohort": "cgmacros",
+        "task": "hyperlipidemia",
+        "n": 45,
+        "n_pos": 23,
+        "control_6stat": 0.5764,
+        "stats8": 0.6857,
+        "raw128": 0.6114,
+        "v3": 0.6747,
+        "v4_ortho_g0.25": 0.6662,
+        "v4_ortho_g0.40": 0.659,
+        "v4_ortho_g0.50": 0.6588,
+        "v4_ortho_g0.75": 0.647,
+        "v4_ortho_g1.00": 0.6406,
+        "v4_shrink_g0.25": 0.6836,
+        "v4_shrink_g0.40": 0.6825,
+        "v4_shrink_g0.50": 0.682,
+        "v4_shrink_g0.75": 0.6745,
+        "elastic_l1_0.2": 0.6741,
+        "elastic_l1_0.5": 0.671,
+        "elastic_l1_0.8": 0.6721,
+        "fold_local_pca_v3": 0.6731
+      },
+      {
+        "cohort": "cgmacros",
+        "task": "obesity",
+        "n": 45,
+        "n_pos": 23,
+        "control_6stat": 0.7013,
+        "stats8": 0.7792,
+        "raw128": 0.8519,
+        "v3": 0.851,
+        "v4_ortho_g0.25": 0.8057,
+        "v4_ortho_g0.40": 0.8095,
+        "v4_ortho_g0.50": 0.8101,
+        "v4_ortho_g0.75": 0.8111,
+        "v4_ortho_g1.00": 0.805,
+        "v4_shrink_g0.25": 0.7987,
+        "v4_shrink_g0.40": 0.8163,
+        "v4_shrink_g0.50": 0.825,
+        "v4_shrink_g0.75": 0.8474,
+        "elastic_l1_0.2": 0.8496,
+        "elastic_l1_0.5": 0.8458,
+        "elastic_l1_0.8": 0.8417,
+        "fold_local_pca_v3": 0.8536
+      },
+      {
+        "cohort": "shanghai_split",
+        "task": "hypoglycemia",
+        "n": 42,
+        "n_pos": 13,
+        "control_6stat": 0.7284,
+        "stats8": 0.7182,
+        "raw128": 0.6913,
+        "v3": 0.7317,
+        "v4_ortho_g0.25": 0.7336,
+        "v4_ortho_g0.40": 0.7314,
+        "v4_ortho_g0.50": 0.7319,
+        "v4_ortho_g0.75": 0.7266,
+        "v4_ortho_g1.00": 0.7106,
+        "v4_shrink_g0.25": 0.7186,
+        "v4_shrink_g0.40": 0.7221,
+        "v4_shrink_g0.50": 0.7259,
+        "v4_shrink_g0.75": 0.7283,
+        "elastic_l1_0.2": 0.7278,
+        "elastic_l1_0.5": 0.7197,
+        "elastic_l1_0.8": 0.7042,
+        "fold_local_pca_v3": 0.7244
+      },
+      {
+        "cohort": "shanghai_split",
+        "task": "hyperlipidemia",
+        "n": 37,
+        "n_pos": 17,
+        "control_6stat": 0.7636,
+        "stats8": 0.7261,
+        "raw128": 0.725,
+        "v3": 0.7451,
+        "v4_ortho_g0.25": 0.7346,
+        "v4_ortho_g0.40": 0.7384,
+        "v4_ortho_g0.50": 0.733,
+        "v4_ortho_g0.75": 0.7255,
+        "v4_ortho_g1.00": 0.7239,
+        "v4_shrink_g0.25": 0.7294,
+        "v4_shrink_g0.40": 0.7295,
+        "v4_shrink_g0.50": 0.7338,
+        "v4_shrink_g0.75": 0.7429,
+        "elastic_l1_0.2": 0.7442,
+        "elastic_l1_0.5": 0.7338,
+        "elastic_l1_0.8": 0.7272,
+        "fold_local_pca_v3": 0.7488
+      },
+      {
+        "cohort": "shanghai_split",
+        "task": "obesity",
+        "n": 42,
+        "n_pos": 4,
+        "control_6stat": 0.2062,
+        "stats8": 0.3707,
+        "raw128": 0.5727,
+        "v3": 0.5274,
+        "v4_ortho_g0.25": 0.3467,
+        "v4_ortho_g0.40": 0.3619,
+        "v4_ortho_g0.50": 0.3711,
+        "v4_ortho_g0.75": 0.3643,
+        "v4_ortho_g1.00": 0.3647,
+        "v4_shrink_g0.25": 0.3804,
+        "v4_shrink_g0.40": 0.402,
+        "v4_shrink_g0.50": 0.4246,
+        "v4_shrink_g0.75": 0.4883,
+        "elastic_l1_0.2": 0.5131,
+        "elastic_l1_0.5": 0.479,
+        "elastic_l1_0.8": 0.4545,
+        "fold_local_pca_v3": 0.5095
+      },
+      {
+        "cohort": "hall",
+        "task": "diabetes",
+        "n": 57,
+        "n_pos": 19,
+        "control_6stat": 0.6956,
+        "stats8": 0.7265,
+        "raw128": 0.7141,
+        "v3": 0.7307,
+        "v4_ortho_g0.25": 0.7392,
+        "v4_ortho_g0.40": 0.7368,
+        "v4_ortho_g0.50": 0.7376,
+        "v4_ortho_g0.75": 0.735,
+        "v4_ortho_g1.00": 0.7385,
+        "v4_shrink_g0.25": 0.7386,
+        "v4_shrink_g0.40": 0.7348,
+        "v4_shrink_g0.50": 0.7366,
+        "v4_shrink_g0.75": 0.7351,
+        "elastic_l1_0.2": 0.7333,
+        "elastic_l1_0.5": 0.7278,
+        "elastic_l1_0.8": 0.7185,
+        "fold_local_pca_v3": 0.7254
+      },
+      {
+        "cohort": "hall",
+        "task": "glucotype_severe",
+        "n": 57,
+        "n_pos": 22,
+        "control_6stat": 0.9897,
+        "stats8": 0.9922,
+        "raw128": 0.9957,
+        "v3": 0.991,
+        "v4_ortho_g0.25": 0.9915,
+        "v4_ortho_g0.40": 0.9905,
+        "v4_ortho_g0.50": 0.9902,
+        "v4_ortho_g0.75": 0.9883,
+        "v4_ortho_g1.00": 0.9874,
+        "v4_shrink_g0.25": 0.9918,
+        "v4_shrink_g0.40": 0.9902,
+        "v4_shrink_g0.50": 0.9904,
+        "v4_shrink_g0.75": 0.9921,
+        "elastic_l1_0.2": 0.9911,
+        "elastic_l1_0.5": 0.9917,
+        "elastic_l1_0.8": 0.9901,
+        "fold_local_pca_v3": 0.9923
+      },
+      {
+        "cohort": "hall",
+        "task": "insulin_resistance",
+        "n": 42,
+        "n_pos": 20,
+        "control_6stat": 0.7672,
+        "stats8": 0.7912,
+        "raw128": 0.7321,
+        "v3": 0.7884,
+        "v4_ortho_g0.25": 0.7844,
+        "v4_ortho_g0.40": 0.7813,
+        "v4_ortho_g0.50": 0.7772,
+        "v4_ortho_g0.75": 0.7667,
+        "v4_ortho_g1.00": 0.7624,
+        "v4_shrink_g0.25": 0.7871,
+        "v4_shrink_g0.40": 0.7855,
+        "v4_shrink_g0.50": 0.786,
+        "v4_shrink_g0.75": 0.7889,
+        "elastic_l1_0.2": 0.7959,
+        "elastic_l1_0.5": 0.8017,
+        "elastic_l1_0.8": 0.7987,
+        "fold_local_pca_v3": 0.782
+      },
+      {
+        "cohort": "hall",
+        "task": "hyperlipidemia",
+        "n": 56,
+        "n_pos": 20,
+        "control_6stat": 0.4692,
+        "stats8": 0.5247,
+        "raw128": 0.4811,
+        "v3": 0.4909,
+        "v4_ortho_g0.25": 0.5,
+        "v4_ortho_g0.40": 0.4944,
+        "v4_ortho_g0.50": 0.4918,
+        "v4_ortho_g0.75": 0.4826,
+        "v4_ortho_g1.00": 0.4754,
+        "v4_shrink_g0.25": 0.5114,
+        "v4_shrink_g0.40": 0.5049,
+        "v4_shrink_g0.50": 0.5004,
+        "v4_shrink_g0.75": 0.494,
+        "elastic_l1_0.2": 0.4947,
+        "elastic_l1_0.5": 0.5023,
+        "elastic_l1_0.8": 0.5012,
+        "fold_local_pca_v3": 0.4881
+      },
+      {
+        "cohort": "hall",
+        "task": "obesity",
+        "n": 57,
+        "n_pos": 8,
+        "control_6stat": 0.3443,
+        "stats8": 0.4743,
+        "raw128": 0.3892,
+        "v3": 0.5231,
+        "v4_ortho_g0.25": 0.5567,
+        "v4_ortho_g0.40": 0.5638,
+        "v4_ortho_g0.50": 0.5569,
+        "v4_ortho_g0.75": 0.5463,
+        "v4_ortho_g1.00": 0.5402,
+        "v4_shrink_g0.25": 0.5118,
+        "v4_shrink_g0.40": 0.5288,
+        "v4_shrink_g0.50": 0.5385,
+        "v4_shrink_g0.75": 0.5332,
+        "elastic_l1_0.2": 0.5155,
+        "elastic_l1_0.5": 0.5035,
+        "elastic_l1_0.8": 0.4846,
+        "fold_local_pca_v3": 0.5524
+      }
+    ],
+    "nested_3fold_selector": {
+      "per_task": {
+        "cgmacros/diabetes": 0.8218,
+        "cgmacros/insulin_resistance": 0.9585,
+        "cgmacros/hyperlipidemia": 0.6598,
+        "cgmacros/obesity": 0.8373,
+        "shanghai_split/hypoglycemia": 0.7021,
+        "shanghai_split/hyperlipidemia": 0.7422,
+        "shanghai_split/obesity": 0.4726,
+        "hall/diabetes": 0.7037,
+        "hall/glucotype_severe": 0.9892,
+        "hall/insulin_resistance": 0.7756,
+        "hall/hyperlipidemia": 0.5035,
+        "hall/obesity": 0.5111
+      },
+      "mean_12task": 0.7231,
+      "mean_11task": 0.7459
+    }
+  },
+  "exp_b_cross_cohort_zeroshot": {
+    "transfers": [
+      {
+        "phenotype": "Diabetes",
+        "direction": "hall -> cgmacros",
+        "n_train": 57,
+        "n_test": 45,
+        "test_prevalence": 0.3111,
+        "pr_auc": {
+          "control_6stat": 0.8071,
+          "stats8": 0.8165,
+          "raw128": 0.4478,
+          "v3": 0.6556,
+          "v4_ortho_g0.5": 0.7361
+        },
+        "roc_auc": {
+          "control_6stat": 0.894,
+          "stats8": 0.8917,
+          "raw128": 0.4831,
+          "v3": 0.8287,
+          "v4_ortho_g0.5": 0.8548
+        }
+      },
+      {
+        "phenotype": "Diabetes",
+        "direction": "cgmacros -> hall",
+        "n_train": 45,
+        "n_test": 57,
+        "test_prevalence": 0.3333,
+        "pr_auc": {
+          "control_6stat": 0.669,
+          "stats8": 0.7076,
+          "raw128": 0.6933,
+          "v3": 0.7251,
+          "v4_ortho_g0.5": 0.7204
+        },
+        "roc_auc": {
+          "control_6stat": 0.7964,
+          "stats8": 0.8296,
+          "raw128": 0.8213,
+          "v3": 0.8366,
+          "v4_ortho_g0.5": 0.8204
+        }
+      },
+      {
+        "phenotype": "Insulin Resistance",
+        "direction": "hall -> cgmacros",
+        "n_train": 42,
+        "n_test": 45,
+        "test_prevalence": 0.7111,
+        "pr_auc": {
+          "control_6stat": 0.9419,
+          "stats8": 0.9376,
+          "raw128": 0.8583,
+          "v3": 0.8913,
+          "v4_ortho_g0.5": 0.9415
+        },
+        "roc_auc": {
+          "control_6stat": 0.8678,
+          "stats8": 0.863,
+          "raw128": 0.7436,
+          "v3": 0.7877,
+          "v4_ortho_g0.5": 0.867
+        }
+      },
+      {
+        "phenotype": "Insulin Resistance",
+        "direction": "cgmacros -> hall",
+        "n_train": 45,
+        "n_test": 42,
+        "test_prevalence": 0.4762,
+        "pr_auc": {
+          "control_6stat": 0.7873,
+          "stats8": 0.807,
+          "raw128": 0.6877,
+          "v3": 0.7524,
+          "v4_ortho_g0.5": 0.7332
+        },
+        "roc_auc": {
+          "control_6stat": 0.7614,
+          "stats8": 0.8023,
+          "raw128": 0.7538,
+          "v3": 0.772,
+          "v4_ortho_g0.5": 0.7742
+        }
+      },
+      {
+        "phenotype": "Hyperlipidemia (LOCO)",
+        "direction": "shanghai_split+hall -> cgmacros",
+        "n_train": 93,
+        "n_test": 45,
+        "test_prevalence": 0.5111,
+        "pr_auc": {
+          "control_6stat": 0.4735,
+          "stats8": 0.4458,
+          "raw128": 0.4975,
+          "v3": 0.4582,
+          "v4_ortho_g0.5": 0.456
+        },
+        "roc_auc": {
+          "control_6stat": 0.3794,
+          "stats8": 0.3775,
+          "raw128": 0.4374,
+          "v3": 0.3874,
+          "v4_ortho_g0.5": 0.3814
+        }
+      },
+      {
+        "phenotype": "Hyperlipidemia (LOCO)",
+        "direction": "cgmacros+hall -> shanghai_split",
+        "n_train": 101,
+        "n_test": 37,
+        "test_prevalence": 0.4595,
+        "pr_auc": {
+          "control_6stat": 0.3467,
+          "stats8": 0.4309,
+          "raw128": 0.4332,
+          "v3": 0.4116,
+          "v4_ortho_g0.5": 0.5094
+        },
+        "roc_auc": {
+          "control_6stat": 0.2618,
+          "stats8": 0.4618,
+          "raw128": 0.4725,
+          "v3": 0.4265,
+          "v4_ortho_g0.5": 0.5373
+        }
+      },
+      {
+        "phenotype": "Hyperlipidemia (LOCO)",
+        "direction": "cgmacros+shanghai_split -> hall",
+        "n_train": 82,
+        "n_test": 56,
+        "test_prevalence": 0.3571,
+        "pr_auc": {
+          "control_6stat": 0.3501,
+          "stats8": 0.4111,
+          "raw128": 0.3518,
+          "v3": 0.3491,
+          "v4_ortho_g0.5": 0.345
+        },
+        "roc_auc": {
+          "control_6stat": 0.4792,
+          "stats8": 0.5083,
+          "raw128": 0.4606,
+          "v3": 0.4764,
+          "v4_ortho_g0.5": 0.4704
+        }
+      },
+      {
+        "phenotype": "Obesity (LOCO)",
+        "direction": "shanghai_split+hall -> cgmacros",
+        "n_train": 99,
+        "n_test": 45,
+        "test_prevalence": 0.5111,
+        "pr_auc": {
+          "control_6stat": 0.6099,
+          "stats8": 0.5156,
+          "raw128": 0.5396,
+          "v3": 0.5333,
+          "v4_ortho_g0.5": 0.492
+        },
+        "roc_auc": {
+          "control_6stat": 0.5356,
+          "stats8": 0.4289,
+          "raw128": 0.4506,
+          "v3": 0.4513,
+          "v4_ortho_g0.5": 0.4229
+        }
+      },
+      {
+        "phenotype": "Obesity (LOCO)",
+        "direction": "cgmacros+hall -> shanghai_split",
+        "n_train": 102,
+        "n_test": 42,
+        "test_prevalence": 0.0952,
+        "pr_auc": {
+          "control_6stat": 0.1224,
+          "stats8": 0.136,
+          "raw128": 0.1804,
+          "v3": 0.1946,
+          "v4_ortho_g0.5": 0.1203
+        },
+        "roc_auc": {
+          "control_6stat": 0.5329,
+          "stats8": 0.5724,
+          "raw128": 0.6842,
+          "v3": 0.7215,
+          "v4_ortho_g0.5": 0.5329
+        }
+      },
+      {
+        "phenotype": "Obesity (LOCO)",
+        "direction": "cgmacros+shanghai_split -> hall",
+        "n_train": 87,
+        "n_test": 57,
+        "test_prevalence": 0.1404,
+        "pr_auc": {
+          "control_6stat": 0.2131,
+          "stats8": 0.174,
+          "raw128": 0.206,
+          "v3": 0.202,
+          "v4_ortho_g0.5": 0.1973
+        },
+        "roc_auc": {
+          "control_6stat": 0.676,
+          "stats8": 0.5944,
+          "raw128": 0.5527,
+          "v3": 0.568,
+          "v4_ortho_g0.5": 0.5417
+        }
+      }
+    ],
+    "mean_10_transfers_pr_auc": {
+      "control_6stat": 0.5321,
+      "stats8": 0.5382,
+      "raw128": 0.4896,
+      "v3": 0.5173,
+      "v4_ortho_g0.5": 0.5251
+    },
+    "mean_10_transfers_roc_auc": {
+      "control_6stat": 0.6184,
+      "stats8": 0.633,
+      "raw128": 0.586,
+      "v3": 0.6256,
+      "v4_ortho_g0.5": 0.6203
+    }
+  },
+  "exp_c_sparsity_noise": {
+    "degradation_table": [
+      {
+        "regime": "1. Clean CGM (0% drop, 288 pts/day)",
+        "control_6stat": 0.6678,
+        "stats8": 0.7149,
+        "raw128": 0.7096,
+        "v3": 0.7352,
+        "v4_shrink_g0.5": 0.7269
+      },
+      {
+        "regime": "2. 50% Random Dropout (~144 pts/day)",
+        "control_6stat": 0.6744,
+        "stats8": 0.7115,
+        "raw128": 0.7105,
+        "v3": 0.7279,
+        "v4_shrink_g0.5": 0.7237
+      },
+      {
+        "regime": "3. 75% Random Dropout (~72 pts/day)",
+        "control_6stat": 0.67,
+        "stats8": 0.6901,
+        "raw128": 0.6932,
+        "v3": 0.6898,
+        "v4_shrink_g0.5": 0.6872
+      },
+      {
+        "regime": "4. 85% Random Dropout (~43 pts/day)",
+        "control_6stat": 0.6641,
+        "stats8": 0.7104,
+        "raw128": 0.6762,
+        "v3": 0.7178,
+        "v4_shrink_g0.5": 0.7122
+      },
+      {
+        "regime": "5. Spot-Check K=12/day + \u03c3=10 mg/dL",
+        "control_6stat": 0.6737,
+        "stats8": 0.6676,
+        "raw128": 0.6448,
+        "v3": 0.6732,
+        "v4_shrink_g0.5": 0.6727
+      },
+      {
+        "regime": "6. Spot-Check K=6/day + \u03c3=20 mg/dL",
+        "control_6stat": 0.679,
+        "stats8": 0.6733,
+        "raw128": 0.67,
+        "v3": 0.6827,
+        "v4_shrink_g0.5": 0.6789
+      }
+    ]
+  },
+  "step3_pretrain_imbalance": {
+    "corpus_4shard_a3": {
+      "total_subjects": 266,
+      "total_days": 3057,
+      "shards": [
+        {
+          "shard": "azt1d",
+          "group": "T1D",
+          "n_subjects": 25,
+          "n_days": 1063,
+          "days_per_subject": 42.52
+        },
+        {
+          "shard": "manchester",
+          "group": "T1D",
+          "n_subjects": 17,
+          "n_days": 1636,
+          "days_per_subject": 96.24
+        },
+        {
+          "shard": "colas_2019",
+          "group": "Non-T1D / Normoglycemic",
+          "n_subjects": 208,
+          "n_days": 208,
+          "days_per_subject": 1.0
+        },
+        {
+          "shard": "big_ideas_lab",
+          "group": "Non-T1D / Prediabetic",
+          "n_subjects": 16,
+          "n_days": 150,
+          "days_per_subject": 9.38
+        }
+      ],
+      "uniform_day_share": {
+        "T1D": 0.8829,
+        "Non-T1D / Normoglycemic": 0.068,
+        "Non-T1D / Prediabetic": 0.0491
+      },
+      "subject_balanced_alpha0.75_share": {
+        "T1D": 0.3301,
+        "Non-T1D / Normoglycemic": 0.5904,
+        "Non-T1D / Prediabetic": 0.0794
+      }
+    },
+    "corpus_5shard_with_shanghai_t2d": {
+      "total_subjects": 336,
+      "total_days": 3963,
+      "shards": [
+        {
+          "shard": "azt1d",
+          "group": "T1D",
+          "n_subjects": 25,
+          "n_days": 1063,
+          "days_per_subject": 42.52
+        },
+        {
+          "shard": "manchester",
+          "group": "T1D",
+          "n_subjects": 17,
+          "n_days": 1636,
+          "days_per_subject": 96.24
+        },
+        {
+          "shard": "colas_2019",
+          "group": "Non-T1D / Normoglycemic",
+          "n_subjects": 208,
+          "n_days": 208,
+          "days_per_subject": 1.0
+        },
+        {
+          "shard": "big_ideas_lab",
+          "group": "Non-T1D / Prediabetic",
+          "n_subjects": 16,
+          "n_days": 150,
+          "days_per_subject": 9.38
+        },
+        {
+          "shard": "shanghai_t2dm_pretrain",
+          "group": "T2D",
+          "n_subjects": 70,
+          "n_days": 906,
+          "days_per_subject": 12.94
+        }
+      ],
+      "uniform_day_share": {
+        "T1D": 0.681,
+        "Non-T1D / Normoglycemic": 0.0525,
+        "Non-T1D / Prediabetic": 0.0379,
+        "T2D": 0.2286
+      },
+      "subject_balanced_alpha0.75_share": {
+        "T1D": 0.2409,
+        "Non-T1D / Normoglycemic": 0.4308,
+        "Non-T1D / Prediabetic": 0.0579,
+        "T2D": 0.2704
+      }
+    }
+  },
+  "step1_weight_audit": {
+    "cgmacros/diabetes": {
+      "control_6stat": {
+        "weights_mean": {
+          "mean": 0.6538,
+          "std": 0.434,
+          "cv": 0.4562,
+          "pct_lt70": -0.6248,
+          "pct_in70_180": -0.1723,
+          "pct_gt180": 0.2655
+        },
+        "weights_std": {
+          "mean": 0.1984,
+          "std": 0.1047,
+          "cv": 0.194,
+          "pct_lt70": 0.1682,
+          "pct_in70_180": 0.1222,
+          "pct_gt180": 0.0988
+        },
+        "seed_ap_scores": [
+          0.9056,
+          0.7778,
+          0.79,
+          0.8622,
+          0.8233,
+          0.85,
+          0.8289,
+          0.8963,
+          0.8611,
+          0.8
+        ],
+        "mean_ap": 0.8395
+      },
+      "stats8": {
+        "weights_mean": {
+          "mean": 0.4344,
+          "std": 0.2643,
+          "pct_lt70": -0.4234,
+          "pct_gt180": 0.1912,
+          "max_dg_dt": 0.3771,
+          "noc_mean": 0.2072,
+          "acf_30m": 0.9803,
+          "acf_int_3h": -0.0939
+        },
+        "weights_std": {
+          "mean": 0.1626,
+          "std": 0.1636,
+          "pct_lt70": 0.1785,
+          "pct_gt180": 0.1559,
+          "max_dg_dt": 0.2563,
+          "noc_mean": 0.2915,
+          "acf_30m": 0.1328,
+          "acf_int_3h": 0.224
+        },
+        "seed_ap_scores": [
+          0.8756,
+          0.7683,
+          0.7833,
+          0.8122,
+          0.8456,
+          0.85,
+          0.8611,
+          0.8761,
+          0.8056,
+          0.7833
+        ],
+        "mean_ap": 0.8261
+      },
+      "v3_hadamard_s42": {
+        "weights_mean": {
+          "Dir1": 0.0492,
+          "Dir2": 0.2788,
+          "Dir3": 0.2773,
+          "Dir4": 0.1939,
+          "mean": 0.2396,
+          "std": 0.2181,
+          "pct_lt70": -0.3747,
+          "pct_gt180": 0.1155,
+          "max_dg_dt": 0.308,
+          "noc_mean": 0.034,
+          "acf_30m": 0.9535,
+          "acf_int_3h": -0.0776
+        },
+        "weights_std": {
+          "Dir1": 0.1479,
+          "Dir2": 0.2486,
+          "Dir3": 0.1491,
+          "Dir4": 0.1394,
+          "mean": 0.0816,
+          "std": 0.1688,
+          "pct_lt70": 0.1953,
+          "pct_gt180": 0.116,
+          "max_dg_dt": 0.2757,
+          "noc_mean": 0.2367,
+          "acf_30m": 0.141,
+          "acf_int_3h": 0.2635
+        },
+        "seed_ap_scores": [
+          0.8344,
+          0.7683,
+          0.7667,
+          0.8075,
+          0.8289,
+          0.8111,
+          0.8167,
+          0.84,
+          0.7956,
+          0.75
+        ],
+        "mean_ap": 0.8019
+      },
+      "v3_rawpc_s42": {
+        "weights_mean": {
+          "PC1": 0.3131,
+          "PC2": -0.1494,
+          "PC3": -0.0961,
+          "PC4": -0.1116,
+          "mean": 0.2915,
+          "std": 0.2509,
+          "pct_lt70": -0.3761,
+          "pct_gt180": 0.167,
+          "max_dg_dt": 0.3312,
+          "noc_mean": 0.0935,
+          "acf_30m": 0.9659,
+          "acf_int_3h": -0.057
+        },
+        "weights_std": {
+          "PC1": 0.1134,
+          "PC2": 0.1971,
+          "PC3": 0.1947,
+          "PC4": 0.2092,
+          "mean": 0.0966,
+          "std": 0.1655,
+          "pct_lt70": 0.1972,
+          "pct_gt180": 0.1011,
+          "max_dg_dt": 0.2722,
+          "noc_mean": 0.242,
+          "acf_30m": 0.1381,
+          "acf_int_3h": 0.2708
+        },
+        "seed_ap_scores": [
+          0.7678,
+          0.7349,
+          0.69,
+          0.7975,
+          0.8122,
+          0.7678,
+          0.7833,
+          0.7678,
+          0.7733,
+          0.75
+        ],
+        "mean_ap": 0.7645
+      }
+    },
+    "shanghai_split/hyperlipidemia": {
+      "control_6stat": {
+        "weights_mean": {
+          "mean": -0.1556,
+          "std": -0.034,
+          "cv": 0.3968,
+          "pct_lt70": -0.6784,
+          "pct_in70_180": 0.6297,
+          "pct_gt180": -0.4439
+        },
+        "weights_std": {
+          "mean": 0.1312,
+          "std": 0.1136,
+          "cv": 0.1658,
+          "pct_lt70": 0.2108,
+          "pct_in70_180": 0.1124,
+          "pct_gt180": 0.1087
+        },
+        "seed_ap_scores": [
+          0.8338,
+          0.7597,
+          0.6899,
+          0.8283,
+          0.7494,
+          0.7433,
+          0.7397,
+          0.7847,
+          0.7135,
+          0.7939
+        ],
+        "mean_ap": 0.7636
+      },
+      "stats8": {
+        "weights_mean": {
+          "mean": -0.2636,
+          "std": -0.5422,
+          "pct_lt70": -0.547,
+          "pct_gt180": -0.6224,
+          "max_dg_dt": -0.1903,
+          "noc_mean": -0.1459,
+          "acf_30m": 0.7728,
+          "acf_int_3h": -0.273
+        },
+        "weights_std": {
+          "mean": 0.1367,
+          "std": 0.1342,
+          "pct_lt70": 0.2437,
+          "pct_gt180": 0.1703,
+          "max_dg_dt": 0.1941,
+          "noc_mean": 0.2299,
+          "acf_30m": 0.1911,
+          "acf_int_3h": 0.2375
+        },
+        "seed_ap_scores": [
+          0.7064,
+          0.7025,
+          0.7608,
+          0.8016,
+          0.6591,
+          0.7238,
+          0.683,
+          0.7731,
+          0.6999,
+          0.7505
+        ],
+        "mean_ap": 0.7261
+      },
+      "v3_hadamard_s42": {
+        "weights_mean": {
+          "Dir1": -0.6508,
+          "Dir2": -0.1023,
+          "Dir3": 0.229,
+          "Dir4": -0.1562,
+          "mean": -0.2128,
+          "std": -0.4275,
+          "pct_lt70": -0.571,
+          "pct_gt180": -0.5002,
+          "max_dg_dt": -0.1649,
+          "noc_mean": -0.0698,
+          "acf_30m": 0.6783,
+          "acf_int_3h": 0.0108
+        },
+        "weights_std": {
+          "Dir1": 0.2173,
+          "Dir2": 0.1599,
+          "Dir3": 0.2287,
+          "Dir4": 0.1466,
+          "mean": 0.0672,
+          "std": 0.1173,
+          "pct_lt70": 0.2399,
+          "pct_gt180": 0.1023,
+          "max_dg_dt": 0.2103,
+          "noc_mean": 0.2082,
+          "acf_30m": 0.1738,
+          "acf_int_3h": 0.2031
+        },
+        "seed_ap_scores": [
+          0.7066,
+          0.7141,
+          0.7775,
+          0.7938,
+          0.7091,
+          0.7286,
+          0.7013,
+          0.8053,
+          0.7146,
+          0.7658
+        ],
+        "mean_ap": 0.7417
+      },
+      "v3_rawpc_s42": {
+        "weights_mean": {
+          "PC1": -0.2889,
+          "PC2": -0.0307,
+          "PC3": -0.3431,
+          "PC4": -0.403,
+          "mean": -0.2947,
+          "std": -0.4588,
+          "pct_lt70": -0.568,
+          "pct_gt180": -0.5524,
+          "max_dg_dt": -0.1736,
+          "noc_mean": -0.1291,
+          "acf_30m": 0.6236,
+          "acf_int_3h": 0.064
+        },
+        "weights_std": {
+          "PC1": 0.0942,
+          "PC2": 0.1443,
+          "PC3": 0.16,
+          "PC4": 0.2445,
+          "mean": 0.0894,
+          "std": 0.1172,
+          "pct_lt70": 0.2462,
+          "pct_gt180": 0.0923,
+          "max_dg_dt": 0.2155,
+          "noc_mean": 0.1955,
+          "acf_30m": 0.17,
+          "acf_int_3h": 0.2026
+        },
+        "seed_ap_scores": [
+          0.6919,
+          0.6808,
+          0.79,
+          0.8105,
+          0.6813,
+          0.7461,
+          0.7105,
+          0.8042,
+          0.7035,
+          0.7669
+        ],
+        "mean_ap": 0.7386
+      }
+    }
+  },
+  "step3_checkpoint_comparison_s42": {
+    "a3_masktoken_s42 (4-shard, 88.3% T1D days)": {
+      "rankme_eval_144": {
+        "rankme": 4.8587,
+        "top1_var": 0.9545,
+        "top2_var": 0.9897,
+        "top4_var": 0.9983,
+        "top8_var": 0.9995,
+        "top16_var": 0.9998,
+        "singular_values_top10": [
+          18.0989,
+          3.4775,
+          1.4714,
+          0.8841,
+          0.4627,
+          0.3126,
+          0.2452,
+          0.1831,
+          0.1682,
+          0.1534
+        ]
+      },
+      "mean_12task_raw128": 0.709,
+      "mean_12task_v3": 0.7341,
+      "mean_12task_v4_ortho_g0.25": 0.7149,
+      "mean_12task_v4_shrink_g0.75": 0.7323,
+      "per_task": {
+        "cgmacros/diabetes": {
+          "raw128": 0.7676,
+          "v3": 0.8019,
+          "v4_ortho_g0.25": 0.8029,
+          "v4_shrink_g0.75": 0.8058
+        },
+        "cgmacros/insulin_resistance": {
+          "raw128": 0.957,
+          "v3": 0.963,
+          "v4_ortho_g0.25": 0.9593,
+          "v4_shrink_g0.75": 0.9636
+        },
+        "cgmacros/hyperlipidemia": {
+          "raw128": 0.5826,
+          "v3": 0.6626,
+          "v4_ortho_g0.25": 0.6604,
+          "v4_shrink_g0.75": 0.6652
+        },
+        "cgmacros/obesity": {
+          "raw128": 0.8642,
+          "v3": 0.8516,
+          "v4_ortho_g0.25": 0.8061,
+          "v4_shrink_g0.75": 0.8477
+        },
+        "shanghai_split/hypoglycemia": {
+          "raw128": 0.7106,
+          "v3": 0.7323,
+          "v4_ortho_g0.25": 0.727,
+          "v4_shrink_g0.75": 0.7269
+        },
+        "shanghai_split/hyperlipidemia": {
+          "raw128": 0.7307,
+          "v3": 0.7417,
+          "v4_ortho_g0.25": 0.7335,
+          "v4_shrink_g0.75": 0.7418
+        },
+        "shanghai_split/obesity": {
+          "raw128": 0.5942,
+          "v3": 0.5133,
+          "v4_ortho_g0.25": 0.3346,
+          "v4_shrink_g0.75": 0.4858
+        },
+        "hall/diabetes": {
+          "raw128": 0.6818,
+          "v3": 0.7257,
+          "v4_ortho_g0.25": 0.737,
+          "v4_shrink_g0.75": 0.7284
+        },
+        "hall/glucotype_severe": {
+          "raw128": 0.9937,
+          "v3": 0.9937,
+          "v4_ortho_g0.25": 0.9915,
+          "v4_shrink_g0.75": 0.9933
+        },
+        "hall/insulin_resistance": {
+          "raw128": 0.7472,
+          "v3": 0.79,
+          "v4_ortho_g0.25": 0.7829,
+          "v4_shrink_g0.75": 0.7928
+        },
+        "hall/hyperlipidemia": {
+          "raw128": 0.5012,
+          "v3": 0.496,
+          "v4_ortho_g0.25": 0.4985,
+          "v4_shrink_g0.75": 0.4968
+        },
+        "hall/obesity": {
+          "raw128": 0.3769,
+          "v3": 0.5372,
+          "v4_ortho_g0.25": 0.5448,
+          "v4_shrink_g0.75": 0.5392
+        }
+      }
+    },
+    "a3_t2d_s42 (5-shard uniform, 68.1% T1D days)": {
+      "rankme_eval_144": {
+        "rankme": 6.2177,
+        "top1_var": 0.7803,
+        "top2_var": 0.9001,
+        "top4_var": 0.9977,
+        "top8_var": 0.9994,
+        "top16_var": 0.9998,
+        "singular_values_top10": [
+          16.8131,
+          6.5879,
+          5.8165,
+          1.2349,
+          0.5257,
+          0.4362,
+          0.3042,
+          0.2447,
+          0.189,
+          0.1757
+        ]
+      },
+      "mean_12task_raw128": 0.7225,
+      "mean_12task_v3": 0.7242,
+      "mean_12task_v4_ortho_g0.25": 0.7129,
+      "mean_12task_v4_shrink_g0.75": 0.7234,
+      "per_task": {
+        "cgmacros/diabetes": {
+          "raw128": 0.8148,
+          "v3": 0.799,
+          "v4_ortho_g0.25": 0.8085,
+          "v4_shrink_g0.75": 0.8085
+        },
+        "cgmacros/insulin_resistance": {
+          "raw128": 0.9573,
+          "v3": 0.9614,
+          "v4_ortho_g0.25": 0.96,
+          "v4_shrink_g0.75": 0.9612
+        },
+        "cgmacros/hyperlipidemia": {
+          "raw128": 0.6203,
+          "v3": 0.6681,
+          "v4_ortho_g0.25": 0.6631,
+          "v4_shrink_g0.75": 0.6717
+        },
+        "cgmacros/obesity": {
+          "raw128": 0.8708,
+          "v3": 0.8526,
+          "v4_ortho_g0.25": 0.789,
+          "v4_shrink_g0.75": 0.8448
+        },
+        "shanghai_split/hypoglycemia": {
+          "raw128": 0.7334,
+          "v3": 0.7143,
+          "v4_ortho_g0.25": 0.7154,
+          "v4_shrink_g0.75": 0.7163
+        },
+        "shanghai_split/hyperlipidemia": {
+          "raw128": 0.7614,
+          "v3": 0.7447,
+          "v4_ortho_g0.25": 0.7292,
+          "v4_shrink_g0.75": 0.7407
+        },
+        "shanghai_split/obesity": {
+          "raw128": 0.5621,
+          "v3": 0.4296,
+          "v4_ortho_g0.25": 0.3005,
+          "v4_shrink_g0.75": 0.4058
+        },
+        "hall/diabetes": {
+          "raw128": 0.6853,
+          "v3": 0.728,
+          "v4_ortho_g0.25": 0.7367,
+          "v4_shrink_g0.75": 0.727
+        },
+        "hall/glucotype_severe": {
+          "raw128": 0.9885,
+          "v3": 0.9882,
+          "v4_ortho_g0.25": 0.9915,
+          "v4_shrink_g0.75": 0.9895
+        },
+        "hall/insulin_resistance": {
+          "raw128": 0.7244,
+          "v3": 0.7819,
+          "v4_ortho_g0.25": 0.7853,
+          "v4_shrink_g0.75": 0.783
+        },
+        "hall/hyperlipidemia": {
+          "raw128": 0.5201,
+          "v3": 0.4944,
+          "v4_ortho_g0.25": 0.5066,
+          "v4_shrink_g0.75": 0.4952
+        },
+        "hall/obesity": {
+          "raw128": 0.4313,
+          "v3": 0.5282,
+          "v4_ortho_g0.25": 0.5691,
+          "v4_shrink_g0.75": 0.5374
+        }
+      }
+    },
+    "a3_subjbal_t2d_s42 (5-shard \u03b1=0.75, 24.1% T1D)": {
+      "rankme_eval_144": {
+        "rankme": 7.2645,
+        "top1_var": 0.6617,
+        "top2_var": 0.8873,
+        "top4_var": 0.9959,
+        "top8_var": 0.999,
+        "top16_var": 0.9997,
+        "singular_values_top10": [
+          15.6673,
+          9.147,
+          5.9498,
+          2.2112,
+          0.7488,
+          0.555,
+          0.4367,
+          0.3119,
+          0.2634,
+          0.2193
+        ]
+      },
+      "mean_12task_raw128": 0.7099,
+      "mean_12task_v3": 0.7309,
+      "mean_12task_v4_ortho_g0.25": 0.7166,
+      "mean_12task_v4_shrink_g0.75": 0.7285,
+      "per_task": {
+        "cgmacros/diabetes": {
+          "raw128": 0.8136,
+          "v3": 0.7973,
+          "v4_ortho_g0.25": 0.8172,
+          "v4_shrink_g0.75": 0.8033
+        },
+        "cgmacros/insulin_resistance": {
+          "raw128": 0.9316,
+          "v3": 0.9616,
+          "v4_ortho_g0.25": 0.9599,
+          "v4_shrink_g0.75": 0.9613
+        },
+        "cgmacros/hyperlipidemia": {
+          "raw128": 0.6226,
+          "v3": 0.6695,
+          "v4_ortho_g0.25": 0.6628,
+          "v4_shrink_g0.75": 0.6723
+        },
+        "cgmacros/obesity": {
+          "raw128": 0.8722,
+          "v3": 0.8679,
+          "v4_ortho_g0.25": 0.808,
+          "v4_shrink_g0.75": 0.862
+        },
+        "shanghai_split/hypoglycemia": {
+          "raw128": 0.7179,
+          "v3": 0.7135,
+          "v4_ortho_g0.25": 0.7145,
+          "v4_shrink_g0.75": 0.7159
+        },
+        "shanghai_split/hyperlipidemia": {
+          "raw128": 0.7127,
+          "v3": 0.7377,
+          "v4_ortho_g0.25": 0.7279,
+          "v4_shrink_g0.75": 0.7364
+        },
+        "shanghai_split/obesity": {
+          "raw128": 0.524,
+          "v3": 0.4967,
+          "v4_ortho_g0.25": 0.3457,
+          "v4_shrink_g0.75": 0.4648
+        },
+        "hall/diabetes": {
+          "raw128": 0.6684,
+          "v3": 0.725,
+          "v4_ortho_g0.25": 0.7391,
+          "v4_shrink_g0.75": 0.7296
+        },
+        "hall/glucotype_severe": {
+          "raw128": 0.9835,
+          "v3": 0.9873,
+          "v4_ortho_g0.25": 0.9905,
+          "v4_shrink_g0.75": 0.9903
+        },
+        "hall/insulin_resistance": {
+          "raw128": 0.7463,
+          "v3": 0.7872,
+          "v4_ortho_g0.25": 0.7825,
+          "v4_shrink_g0.75": 0.7852
+        },
+        "hall/hyperlipidemia": {
+          "raw128": 0.4818,
+          "v3": 0.4954,
+          "v4_ortho_g0.25": 0.4963,
+          "v4_shrink_g0.75": 0.4935
+        },
+        "hall/obesity": {
+          "raw128": 0.4444,
+          "v3": 0.5312,
+          "v4_ortho_g0.25": 0.5553,
+          "v4_shrink_g0.75": 0.5276
+        }
+      }
+    }
+  }
+}
